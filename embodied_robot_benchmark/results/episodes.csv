@@ -1,0 +1,1001 @@
+seed,scenario,success,collisions,steps,recovery_steps,agent
+0,normal,0,77,120,,Reactive
+1,normal,1,0,50,,Reactive
+2,normal,0,108,120,,Reactive
+3,normal,1,0,50,,Reactive
+4,normal,1,0,50,,Reactive
+5,normal,0,99,120,,Reactive
+6,normal,0,103,120,,Reactive
+7,normal,0,108,120,,Reactive
+8,normal,0,110,120,,Reactive
+9,normal,0,76,120,,Reactive
+10,normal,1,0,50,,Reactive
+11,normal,0,117,120,,Reactive
+12,normal,0,113,120,,Reactive
+13,normal,0,78,120,,Reactive
+14,normal,0,94,120,,Reactive
+15,normal,1,0,50,,Reactive
+16,normal,0,78,120,,Reactive
+17,normal,0,92,120,,Reactive
+18,normal,0,91,120,,Reactive
+19,normal,0,100,120,,Reactive
+20,normal,1,0,50,,Reactive
+21,normal,0,112,120,,Reactive
+22,normal,0,79,120,,Reactive
+23,normal,0,116,120,,Reactive
+24,normal,0,104,120,,Reactive
+25,normal,1,0,50,,Reactive
+26,normal,0,110,120,,Reactive
+27,normal,0,105,120,,Reactive
+28,normal,0,78,120,,Reactive
+29,normal,0,103,120,,Reactive
+30,normal,0,80,120,,Reactive
+31,normal,1,0,50,,Reactive
+32,normal,0,104,120,,Reactive
+33,normal,1,0,50,,Reactive
+34,normal,0,77,120,,Reactive
+35,normal,0,103,120,,Reactive
+36,normal,0,111,120,,Reactive
+37,normal,0,115,120,,Reactive
+38,normal,0,117,120,,Reactive
+39,normal,0,96,120,,Reactive
+40,normal,0,117,120,,Reactive
+41,normal,0,102,120,,Reactive
+42,normal,0,83,120,,Reactive
+43,normal,0,108,120,,Reactive
+44,normal,0,89,120,,Reactive
+45,normal,0,94,120,,Reactive
+46,normal,0,104,120,,Reactive
+47,normal,0,84,120,,Reactive
+48,normal,0,118,120,,Reactive
+49,normal,1,0,50,,Reactive
+0,noise,0,77,120,,Reactive
+1,noise,1,0,50,,Reactive
+2,noise,0,108,120,,Reactive
+3,noise,1,0,50,,Reactive
+4,noise,1,0,50,,Reactive
+5,noise,0,99,120,,Reactive
+6,noise,0,103,120,,Reactive
+7,noise,0,108,120,,Reactive
+8,noise,0,110,120,,Reactive
+9,noise,0,76,120,,Reactive
+10,noise,1,0,50,,Reactive
+11,noise,0,117,120,,Reactive
+12,noise,0,113,120,,Reactive
+13,noise,0,78,120,,Reactive
+14,noise,0,94,120,,Reactive
+15,noise,1,0,50,,Reactive
+16,noise,0,78,120,,Reactive
+17,noise,0,92,120,,Reactive
+18,noise,0,91,120,,Reactive
+19,noise,0,100,120,,Reactive
+20,noise,1,0,50,,Reactive
+21,noise,0,112,120,,Reactive
+22,noise,0,79,120,,Reactive
+23,noise,0,116,120,,Reactive
+24,noise,0,104,120,,Reactive
+25,noise,1,0,50,,Reactive
+26,noise,0,110,120,,Reactive
+27,noise,0,105,120,,Reactive
+28,noise,0,78,120,,Reactive
+29,noise,0,103,120,,Reactive
+30,noise,0,80,120,,Reactive
+31,noise,1,0,50,,Reactive
+32,noise,0,104,120,,Reactive
+33,noise,1,0,50,,Reactive
+34,noise,0,77,120,,Reactive
+35,noise,0,103,120,,Reactive
+36,noise,0,111,120,,Reactive
+37,noise,0,115,120,,Reactive
+38,noise,0,117,120,,Reactive
+39,noise,0,96,120,,Reactive
+40,noise,0,117,120,,Reactive
+41,noise,0,102,120,,Reactive
+42,noise,0,83,120,,Reactive
+43,noise,0,108,120,,Reactive
+44,noise,0,89,120,,Reactive
+45,noise,0,94,120,,Reactive
+46,noise,0,104,120,,Reactive
+47,noise,0,84,120,,Reactive
+48,noise,0,118,120,,Reactive
+49,noise,1,0,50,,Reactive
+0,dropout,0,77,120,,Reactive
+1,dropout,1,0,50,,Reactive
+2,dropout,0,108,120,,Reactive
+3,dropout,1,0,50,,Reactive
+4,dropout,1,0,50,,Reactive
+5,dropout,0,99,120,,Reactive
+6,dropout,0,103,120,,Reactive
+7,dropout,0,107,120,,Reactive
+8,dropout,0,110,120,,Reactive
+9,dropout,0,76,120,,Reactive
+10,dropout,1,0,50,,Reactive
+11,dropout,0,117,120,,Reactive
+12,dropout,0,113,120,,Reactive
+13,dropout,0,79,120,,Reactive
+14,dropout,0,94,120,,Reactive
+15,dropout,1,0,50,,Reactive
+16,dropout,0,78,120,,Reactive
+17,dropout,0,92,120,,Reactive
+18,dropout,0,91,120,,Reactive
+19,dropout,0,100,120,,Reactive
+20,dropout,1,0,50,,Reactive
+21,dropout,0,112,120,,Reactive
+22,dropout,0,79,120,,Reactive
+23,dropout,0,116,120,,Reactive
+24,dropout,0,104,120,,Reactive
+25,dropout,1,0,50,,Reactive
+26,dropout,0,111,120,,Reactive
+27,dropout,0,106,120,,Reactive
+28,dropout,0,78,120,,Reactive
+29,dropout,0,103,120,,Reactive
+30,dropout,0,80,120,,Reactive
+31,dropout,1,0,50,,Reactive
+32,dropout,0,105,120,,Reactive
+33,dropout,1,0,50,,Reactive
+34,dropout,0,77,120,,Reactive
+35,dropout,0,103,120,,Reactive
+36,dropout,0,111,120,,Reactive
+37,dropout,0,115,120,,Reactive
+38,dropout,0,117,120,,Reactive
+39,dropout,0,96,120,,Reactive
+40,dropout,0,117,120,,Reactive
+41,dropout,0,102,120,,Reactive
+42,dropout,0,83,120,,Reactive
+43,dropout,0,108,120,,Reactive
+44,dropout,0,89,120,,Reactive
+45,dropout,0,94,120,,Reactive
+46,dropout,0,104,120,,Reactive
+47,dropout,0,84,120,,Reactive
+48,dropout,0,118,120,,Reactive
+49,dropout,1,0,50,,Reactive
+0,goal_change,0,77,120,,Reactive
+1,goal_change,0,60,120,,Reactive
+2,goal_change,0,108,120,,Reactive
+3,goal_change,0,69,120,,Reactive
+4,goal_change,0,67,120,,Reactive
+5,goal_change,0,99,120,,Reactive
+6,goal_change,0,85,120,,Reactive
+7,goal_change,0,108,120,,Reactive
+8,goal_change,0,110,120,,Reactive
+9,goal_change,0,76,120,,Reactive
+10,goal_change,0,75,120,,Reactive
+11,goal_change,0,117,120,,Reactive
+12,goal_change,0,113,120,,Reactive
+13,goal_change,1,5,76,31.0,Reactive
+14,goal_change,0,94,120,,Reactive
+15,goal_change,0,58,120,,Reactive
+16,goal_change,1,5,77,32.0,Reactive
+17,goal_change,0,92,120,,Reactive
+18,goal_change,0,84,120,,Reactive
+19,goal_change,0,100,120,,Reactive
+20,goal_change,1,0,80,35.0,Reactive
+21,goal_change,1,38,76,31.0,Reactive
+22,goal_change,0,79,120,,Reactive
+23,goal_change,0,116,120,,Reactive
+24,goal_change,0,104,120,,Reactive
+25,goal_change,1,0,80,35.0,Reactive
+26,goal_change,0,110,120,,Reactive
+27,goal_change,0,105,120,,Reactive
+28,goal_change,0,78,120,,Reactive
+29,goal_change,1,28,71,26.0,Reactive
+30,goal_change,0,80,120,,Reactive
+31,goal_change,0,63,120,,Reactive
+32,goal_change,0,96,120,,Reactive
+33,goal_change,1,0,80,35.0,Reactive
+34,goal_change,0,67,120,,Reactive
+35,goal_change,0,101,120,,Reactive
+36,goal_change,0,105,120,,Reactive
+37,goal_change,0,95,120,,Reactive
+38,goal_change,1,42,78,33.0,Reactive
+39,goal_change,0,96,120,,Reactive
+40,goal_change,0,117,120,,Reactive
+41,goal_change,0,102,120,,Reactive
+42,goal_change,1,10,75,30.0,Reactive
+43,goal_change,0,88,120,,Reactive
+44,goal_change,0,72,120,,Reactive
+45,goal_change,0,94,120,,Reactive
+46,goal_change,0,95,120,,Reactive
+47,goal_change,0,84,120,,Reactive
+48,goal_change,0,118,120,,Reactive
+49,goal_change,0,71,120,,Reactive
+0,normal,1,0,52,,Vector field
+1,normal,1,0,52,,Vector field
+2,normal,1,0,55,,Vector field
+3,normal,1,0,52,,Vector field
+4,normal,1,0,50,,Vector field
+5,normal,1,0,53,,Vector field
+6,normal,1,0,61,,Vector field
+7,normal,1,0,59,,Vector field
+8,normal,1,1,55,,Vector field
+9,normal,1,4,56,,Vector field
+10,normal,1,0,51,,Vector field
+11,normal,1,0,52,,Vector field
+12,normal,1,1,57,,Vector field
+13,normal,1,0,55,,Vector field
+14,normal,1,0,56,,Vector field
+15,normal,1,0,52,,Vector field
+16,normal,1,0,54,,Vector field
+17,normal,1,0,53,,Vector field
+18,normal,1,0,54,,Vector field
+19,normal,1,2,74,,Vector field
+20,normal,1,0,51,,Vector field
+21,normal,1,0,53,,Vector field
+22,normal,1,0,53,,Vector field
+23,normal,1,1,60,,Vector field
+24,normal,1,5,64,,Vector field
+25,normal,1,0,52,,Vector field
+26,normal,1,0,53,,Vector field
+27,normal,1,0,59,,Vector field
+28,normal,1,0,53,,Vector field
+29,normal,1,3,58,,Vector field
+30,normal,1,0,52,,Vector field
+31,normal,1,0,52,,Vector field
+32,normal,1,1,55,,Vector field
+33,normal,1,0,52,,Vector field
+34,normal,1,1,55,,Vector field
+35,normal,1,0,60,,Vector field
+36,normal,1,0,55,,Vector field
+37,normal,1,0,61,,Vector field
+38,normal,1,0,54,,Vector field
+39,normal,1,0,62,,Vector field
+40,normal,1,2,63,,Vector field
+41,normal,1,0,52,,Vector field
+42,normal,1,1,55,,Vector field
+43,normal,1,2,58,,Vector field
+44,normal,1,0,57,,Vector field
+45,normal,1,0,54,,Vector field
+46,normal,1,3,61,,Vector field
+47,normal,1,0,54,,Vector field
+48,normal,1,1,59,,Vector field
+49,normal,1,0,52,,Vector field
+0,noise,1,0,52,,Vector field
+1,noise,1,0,52,,Vector field
+2,noise,1,0,55,,Vector field
+3,noise,1,0,52,,Vector field
+4,noise,1,0,50,,Vector field
+5,noise,1,0,54,,Vector field
+6,noise,1,0,62,,Vector field
+7,noise,1,0,60,,Vector field
+8,noise,1,1,55,,Vector field
+9,noise,1,0,51,,Vector field
+10,noise,1,0,52,,Vector field
+11,noise,1,0,52,,Vector field
+12,noise,1,1,57,,Vector field
+13,noise,1,0,55,,Vector field
+14,noise,1,0,55,,Vector field
+15,noise,1,0,52,,Vector field
+16,noise,1,0,55,,Vector field
+17,noise,1,0,55,,Vector field
+18,noise,1,0,54,,Vector field
+19,noise,1,1,70,,Vector field
+20,noise,1,0,51,,Vector field
+21,noise,1,0,53,,Vector field
+22,noise,1,0,53,,Vector field
+23,noise,1,4,64,,Vector field
+24,noise,1,6,63,,Vector field
+25,noise,1,0,52,,Vector field
+26,noise,1,0,53,,Vector field
+27,noise,1,2,61,,Vector field
+28,noise,1,0,53,,Vector field
+29,noise,1,5,60,,Vector field
+30,noise,1,0,52,,Vector field
+31,noise,1,0,51,,Vector field
+32,noise,1,0,54,,Vector field
+33,noise,1,0,52,,Vector field
+34,noise,1,0,56,,Vector field
+35,noise,1,0,61,,Vector field
+36,noise,1,0,56,,Vector field
+37,noise,1,0,60,,Vector field
+38,noise,1,0,54,,Vector field
+39,noise,1,3,66,,Vector field
+40,noise,1,2,64,,Vector field
+41,noise,1,0,52,,Vector field
+42,noise,1,1,56,,Vector field
+43,noise,1,2,58,,Vector field
+44,noise,1,1,57,,Vector field
+45,noise,1,0,54,,Vector field
+46,noise,1,1,58,,Vector field
+47,noise,1,0,57,,Vector field
+48,noise,1,3,65,,Vector field
+49,noise,1,0,51,,Vector field
+0,dropout,1,0,52,,Vector field
+1,dropout,1,0,52,,Vector field
+2,dropout,1,0,55,,Vector field
+3,dropout,1,0,52,,Vector field
+4,dropout,1,0,50,,Vector field
+5,dropout,1,0,54,,Vector field
+6,dropout,1,5,65,,Vector field
+7,dropout,1,2,62,,Vector field
+8,dropout,1,1,55,,Vector field
+9,dropout,1,1,52,,Vector field
+10,dropout,1,0,51,,Vector field
+11,dropout,1,0,52,,Vector field
+12,dropout,1,1,57,,Vector field
+13,dropout,1,0,55,,Vector field
+14,dropout,1,0,55,,Vector field
+15,dropout,1,0,52,,Vector field
+16,dropout,1,0,53,,Vector field
+17,dropout,1,0,53,,Vector field
+18,dropout,1,0,54,,Vector field
+19,dropout,1,1,72,,Vector field
+20,dropout,1,0,51,,Vector field
+21,dropout,1,0,53,,Vector field
+22,dropout,1,0,53,,Vector field
+23,dropout,1,0,60,,Vector field
+24,dropout,1,7,63,,Vector field
+25,dropout,1,0,52,,Vector field
+26,dropout,1,0,53,,Vector field
+27,dropout,1,1,61,,Vector field
+28,dropout,1,0,54,,Vector field
+29,dropout,1,4,59,,Vector field
+30,dropout,1,0,52,,Vector field
+31,dropout,1,0,52,,Vector field
+32,dropout,1,0,54,,Vector field
+33,dropout,1,0,52,,Vector field
+34,dropout,1,5,59,,Vector field
+35,dropout,1,0,59,,Vector field
+36,dropout,1,0,54,,Vector field
+37,dropout,1,2,63,,Vector field
+38,dropout,1,0,54,,Vector field
+39,dropout,1,2,64,,Vector field
+40,dropout,1,2,64,,Vector field
+41,dropout,1,0,52,,Vector field
+42,dropout,1,1,55,,Vector field
+43,dropout,1,6,61,,Vector field
+44,dropout,1,0,56,,Vector field
+45,dropout,1,1,57,,Vector field
+46,dropout,1,2,58,,Vector field
+47,dropout,1,1,55,,Vector field
+48,dropout,1,2,62,,Vector field
+49,dropout,1,0,52,,Vector field
+0,goal_change,1,0,87,42.0,Vector field
+1,goal_change,1,0,81,36.0,Vector field
+2,goal_change,1,0,76,31.0,Vector field
+3,goal_change,1,0,82,37.0,Vector field
+4,goal_change,1,0,81,36.0,Vector field
+5,goal_change,1,0,86,41.0,Vector field
+6,goal_change,1,0,79,34.0,Vector field
+7,goal_change,1,0,82,37.0,Vector field
+8,goal_change,1,1,78,33.0,Vector field
+9,goal_change,1,5,88,43.0,Vector field
+10,goal_change,1,0,88,43.0,Vector field
+11,goal_change,1,0,80,35.0,Vector field
+12,goal_change,1,1,78,33.0,Vector field
+13,goal_change,1,0,72,27.0,Vector field
+14,goal_change,1,0,85,40.0,Vector field
+15,goal_change,1,1,88,43.0,Vector field
+16,goal_change,1,0,73,28.0,Vector field
+17,goal_change,1,0,78,33.0,Vector field
+18,goal_change,1,0,75,30.0,Vector field
+19,goal_change,1,2,58,13.0,Vector field
+20,goal_change,1,0,80,35.0,Vector field
+21,goal_change,1,1,84,39.0,Vector field
+22,goal_change,1,1,80,35.0,Vector field
+23,goal_change,1,1,80,35.0,Vector field
+24,goal_change,1,3,72,27.0,Vector field
+25,goal_change,1,0,82,37.0,Vector field
+26,goal_change,1,0,79,34.0,Vector field
+27,goal_change,1,0,76,31.0,Vector field
+28,goal_change,1,0,93,48.0,Vector field
+29,goal_change,1,3,73,28.0,Vector field
+30,goal_change,1,0,83,38.0,Vector field
+31,goal_change,1,1,83,38.0,Vector field
+32,goal_change,1,4,83,38.0,Vector field
+33,goal_change,1,0,79,34.0,Vector field
+34,goal_change,1,1,94,49.0,Vector field
+35,goal_change,1,0,76,31.0,Vector field
+36,goal_change,1,0,81,36.0,Vector field
+37,goal_change,1,0,89,44.0,Vector field
+38,goal_change,1,0,76,31.0,Vector field
+39,goal_change,1,1,102,57.0,Vector field
+40,goal_change,1,2,86,41.0,Vector field
+41,goal_change,1,1,82,37.0,Vector field
+42,goal_change,1,1,75,30.0,Vector field
+43,goal_change,1,3,78,33.0,Vector field
+44,goal_change,1,2,84,39.0,Vector field
+45,goal_change,1,0,83,38.0,Vector field
+46,goal_change,1,4,82,37.0,Vector field
+47,goal_change,1,0,81,36.0,Vector field
+48,goal_change,1,1,82,37.0,Vector field
+49,goal_change,1,4,92,47.0,Vector field
+0,normal,1,0,52,,Q-learning seed 0
+1,normal,1,0,53,,Q-learning seed 0
+2,normal,1,0,57,,Q-learning seed 0
+3,normal,1,0,51,,Q-learning seed 0
+4,normal,1,0,50,,Q-learning seed 0
+5,normal,1,0,54,,Q-learning seed 0
+6,normal,1,4,88,,Q-learning seed 0
+7,normal,1,0,57,,Q-learning seed 0
+8,normal,1,0,55,,Q-learning seed 0
+9,normal,0,75,120,,Q-learning seed 0
+10,normal,1,0,52,,Q-learning seed 0
+11,normal,1,0,53,,Q-learning seed 0
+12,normal,1,0,61,,Q-learning seed 0
+13,normal,1,0,57,,Q-learning seed 0
+14,normal,1,0,58,,Q-learning seed 0
+15,normal,1,0,53,,Q-learning seed 0
+16,normal,1,0,54,,Q-learning seed 0
+17,normal,1,0,54,,Q-learning seed 0
+18,normal,1,1,58,,Q-learning seed 0
+19,normal,1,1,56,,Q-learning seed 0
+20,normal,1,0,51,,Q-learning seed 0
+21,normal,1,0,58,,Q-learning seed 0
+22,normal,1,1,60,,Q-learning seed 0
+23,normal,1,0,60,,Q-learning seed 0
+24,normal,1,0,64,,Q-learning seed 0
+25,normal,1,0,52,,Q-learning seed 0
+26,normal,1,0,54,,Q-learning seed 0
+27,normal,1,0,61,,Q-learning seed 0
+28,normal,1,0,54,,Q-learning seed 0
+29,normal,1,2,77,,Q-learning seed 0
+30,normal,1,0,52,,Q-learning seed 0
+31,normal,1,0,52,,Q-learning seed 0
+32,normal,0,102,120,,Q-learning seed 0
+33,normal,1,0,53,,Q-learning seed 0
+34,normal,1,0,55,,Q-learning seed 0
+35,normal,1,0,64,,Q-learning seed 0
+36,normal,1,1,62,,Q-learning seed 0
+37,normal,1,0,61,,Q-learning seed 0
+38,normal,1,0,55,,Q-learning seed 0
+39,normal,1,0,62,,Q-learning seed 0
+40,normal,1,0,57,,Q-learning seed 0
+41,normal,1,0,53,,Q-learning seed 0
+42,normal,1,0,63,,Q-learning seed 0
+43,normal,1,0,54,,Q-learning seed 0
+44,normal,1,0,55,,Q-learning seed 0
+45,normal,1,1,61,,Q-learning seed 0
+46,normal,1,0,58,,Q-learning seed 0
+47,normal,1,0,56,,Q-learning seed 0
+48,normal,1,0,56,,Q-learning seed 0
+49,normal,1,0,52,,Q-learning seed 0
+0,noise,1,0,53,,Q-learning seed 0
+1,noise,1,0,53,,Q-learning seed 0
+2,noise,1,3,61,,Q-learning seed 0
+3,noise,1,0,51,,Q-learning seed 0
+4,noise,1,0,50,,Q-learning seed 0
+5,noise,1,0,54,,Q-learning seed 0
+6,noise,1,9,73,,Q-learning seed 0
+7,noise,1,0,57,,Q-learning seed 0
+8,noise,1,0,54,,Q-learning seed 0
+9,noise,1,2,69,,Q-learning seed 0
+10,noise,1,0,52,,Q-learning seed 0
+11,noise,1,0,54,,Q-learning seed 0
+12,noise,1,0,60,,Q-learning seed 0
+13,noise,1,0,56,,Q-learning seed 0
+14,noise,1,0,57,,Q-learning seed 0
+15,noise,1,0,52,,Q-learning seed 0
+16,noise,1,0,55,,Q-learning seed 0
+17,noise,1,0,54,,Q-learning seed 0
+18,noise,1,0,55,,Q-learning seed 0
+19,noise,1,0,72,,Q-learning seed 0
+20,noise,1,0,51,,Q-learning seed 0
+21,noise,1,1,72,,Q-learning seed 0
+22,noise,1,0,55,,Q-learning seed 0
+23,noise,1,0,60,,Q-learning seed 0
+24,noise,1,0,64,,Q-learning seed 0
+25,noise,1,0,52,,Q-learning seed 0
+26,noise,1,0,53,,Q-learning seed 0
+27,noise,1,4,65,,Q-learning seed 0
+28,noise,1,0,54,,Q-learning seed 0
+29,noise,1,2,79,,Q-learning seed 0
+30,noise,1,0,52,,Q-learning seed 0
+31,noise,1,0,51,,Q-learning seed 0
+32,noise,0,102,120,,Q-learning seed 0
+33,noise,1,0,51,,Q-learning seed 0
+34,noise,1,0,56,,Q-learning seed 0
+35,noise,1,0,63,,Q-learning seed 0
+36,noise,1,0,56,,Q-learning seed 0
+37,noise,1,0,61,,Q-learning seed 0
+38,noise,1,0,54,,Q-learning seed 0
+39,noise,1,0,62,,Q-learning seed 0
+40,noise,1,0,57,,Q-learning seed 0
+41,noise,1,0,52,,Q-learning seed 0
+42,noise,1,0,63,,Q-learning seed 0
+43,noise,1,0,54,,Q-learning seed 0
+44,noise,1,0,57,,Q-learning seed 0
+45,noise,1,1,57,,Q-learning seed 0
+46,noise,1,0,57,,Q-learning seed 0
+47,noise,1,0,56,,Q-learning seed 0
+48,noise,1,0,56,,Q-learning seed 0
+49,noise,1,0,51,,Q-learning seed 0
+0,dropout,1,0,52,,Q-learning seed 0
+1,dropout,1,0,53,,Q-learning seed 0
+2,dropout,1,0,57,,Q-learning seed 0
+3,dropout,1,0,51,,Q-learning seed 0
+4,dropout,1,0,50,,Q-learning seed 0
+5,dropout,1,0,54,,Q-learning seed 0
+6,dropout,1,1,69,,Q-learning seed 0
+7,dropout,1,0,57,,Q-learning seed 0
+8,dropout,1,0,54,,Q-learning seed 0
+9,dropout,1,41,93,,Q-learning seed 0
+10,dropout,1,0,52,,Q-learning seed 0
+11,dropout,1,0,52,,Q-learning seed 0
+12,dropout,1,0,61,,Q-learning seed 0
+13,dropout,1,2,59,,Q-learning seed 0
+14,dropout,1,0,56,,Q-learning seed 0
+15,dropout,1,0,52,,Q-learning seed 0
+16,dropout,1,0,54,,Q-learning seed 0
+17,dropout,1,0,54,,Q-learning seed 0
+18,dropout,1,2,57,,Q-learning seed 0
+19,dropout,1,1,56,,Q-learning seed 0
+20,dropout,1,0,51,,Q-learning seed 0
+21,dropout,1,0,71,,Q-learning seed 0
+22,dropout,1,1,60,,Q-learning seed 0
+23,dropout,1,0,59,,Q-learning seed 0
+24,dropout,1,0,63,,Q-learning seed 0
+25,dropout,1,0,52,,Q-learning seed 0
+26,dropout,1,0,54,,Q-learning seed 0
+27,dropout,1,0,59,,Q-learning seed 0
+28,dropout,1,0,54,,Q-learning seed 0
+29,dropout,0,52,120,,Q-learning seed 0
+30,dropout,1,0,52,,Q-learning seed 0
+31,dropout,1,0,52,,Q-learning seed 0
+32,dropout,0,102,120,,Q-learning seed 0
+33,dropout,1,0,51,,Q-learning seed 0
+34,dropout,1,2,58,,Q-learning seed 0
+35,dropout,1,3,67,,Q-learning seed 0
+36,dropout,1,2,63,,Q-learning seed 0
+37,dropout,1,0,60,,Q-learning seed 0
+38,dropout,1,0,55,,Q-learning seed 0
+39,dropout,1,0,63,,Q-learning seed 0
+40,dropout,1,3,59,,Q-learning seed 0
+41,dropout,1,0,53,,Q-learning seed 0
+42,dropout,1,0,62,,Q-learning seed 0
+43,dropout,1,0,54,,Q-learning seed 0
+44,dropout,1,0,55,,Q-learning seed 0
+45,dropout,1,5,65,,Q-learning seed 0
+46,dropout,1,1,56,,Q-learning seed 0
+47,dropout,1,0,54,,Q-learning seed 0
+48,dropout,1,0,55,,Q-learning seed 0
+49,dropout,1,0,52,,Q-learning seed 0
+0,goal_change,1,0,89,44.0,Q-learning seed 0
+1,goal_change,1,0,83,38.0,Q-learning seed 0
+2,goal_change,1,0,77,32.0,Q-learning seed 0
+3,goal_change,1,0,84,39.0,Q-learning seed 0
+4,goal_change,1,0,82,37.0,Q-learning seed 0
+5,goal_change,0,48,120,,Q-learning seed 0
+6,goal_change,1,4,80,35.0,Q-learning seed 0
+7,goal_change,1,0,80,35.0,Q-learning seed 0
+8,goal_change,0,54,120,,Q-learning seed 0
+9,goal_change,0,75,120,,Q-learning seed 0
+10,goal_change,1,1,91,46.0,Q-learning seed 0
+11,goal_change,1,0,81,36.0,Q-learning seed 0
+12,goal_change,1,0,80,35.0,Q-learning seed 0
+13,goal_change,1,2,104,59.0,Q-learning seed 0
+14,goal_change,1,0,87,42.0,Q-learning seed 0
+15,goal_change,0,54,120,,Q-learning seed 0
+16,goal_change,1,0,74,29.0,Q-learning seed 0
+17,goal_change,1,0,78,33.0,Q-learning seed 0
+18,goal_change,1,1,80,35.0,Q-learning seed 0
+19,goal_change,1,1,86,41.0,Q-learning seed 0
+20,goal_change,1,0,80,35.0,Q-learning seed 0
+21,goal_change,1,0,74,29.0,Q-learning seed 0
+22,goal_change,1,1,85,40.0,Q-learning seed 0
+23,goal_change,0,58,120,,Q-learning seed 0
+24,goal_change,1,0,94,49.0,Q-learning seed 0
+25,goal_change,1,0,86,41.0,Q-learning seed 0
+26,goal_change,1,0,80,35.0,Q-learning seed 0
+27,goal_change,1,0,100,55.0,Q-learning seed 0
+28,goal_change,1,0,91,46.0,Q-learning seed 0
+29,goal_change,1,0,98,53.0,Q-learning seed 0
+30,goal_change,1,0,84,39.0,Q-learning seed 0
+31,goal_change,0,62,120,,Q-learning seed 0
+32,goal_change,0,102,120,,Q-learning seed 0
+33,goal_change,1,0,78,33.0,Q-learning seed 0
+34,goal_change,1,0,94,49.0,Q-learning seed 0
+35,goal_change,1,0,75,30.0,Q-learning seed 0
+36,goal_change,1,1,82,37.0,Q-learning seed 0
+37,goal_change,1,0,91,46.0,Q-learning seed 0
+38,goal_change,1,0,76,31.0,Q-learning seed 0
+39,goal_change,1,1,102,57.0,Q-learning seed 0
+40,goal_change,1,4,105,60.0,Q-learning seed 0
+41,goal_change,0,58,120,,Q-learning seed 0
+42,goal_change,1,0,95,50.0,Q-learning seed 0
+43,goal_change,1,1,85,40.0,Q-learning seed 0
+44,goal_change,1,0,83,38.0,Q-learning seed 0
+45,goal_change,1,1,92,47.0,Q-learning seed 0
+46,goal_change,1,0,79,34.0,Q-learning seed 0
+47,goal_change,1,0,83,38.0,Q-learning seed 0
+48,goal_change,1,0,115,70.0,Q-learning seed 0
+49,goal_change,0,64,120,,Q-learning seed 0
+0,normal,0,64,120,,Q-learning seed 1
+1,normal,0,49,120,,Q-learning seed 1
+2,normal,0,116,120,,Q-learning seed 1
+3,normal,1,0,79,,Q-learning seed 1
+4,normal,0,56,120,,Q-learning seed 1
+5,normal,0,106,120,,Q-learning seed 1
+6,normal,0,54,120,,Q-learning seed 1
+7,normal,1,0,79,,Q-learning seed 1
+8,normal,1,0,79,,Q-learning seed 1
+9,normal,0,50,120,,Q-learning seed 1
+10,normal,1,0,80,,Q-learning seed 1
+11,normal,0,96,120,,Q-learning seed 1
+12,normal,1,0,79,,Q-learning seed 1
+13,normal,0,58,120,,Q-learning seed 1
+14,normal,0,1,120,,Q-learning seed 1
+15,normal,0,107,120,,Q-learning seed 1
+16,normal,1,0,80,,Q-learning seed 1
+17,normal,0,62,120,,Q-learning seed 1
+18,normal,0,84,120,,Q-learning seed 1
+19,normal,0,72,120,,Q-learning seed 1
+20,normal,0,56,120,,Q-learning seed 1
+21,normal,0,71,120,,Q-learning seed 1
+22,normal,0,74,120,,Q-learning seed 1
+23,normal,1,0,79,,Q-learning seed 1
+24,normal,0,71,120,,Q-learning seed 1
+25,normal,0,66,120,,Q-learning seed 1
+26,normal,1,0,81,,Q-learning seed 1
+27,normal,0,1,120,,Q-learning seed 1
+28,normal,0,71,120,,Q-learning seed 1
+29,normal,0,47,120,,Q-learning seed 1
+30,normal,1,0,79,,Q-learning seed 1
+31,normal,0,48,120,,Q-learning seed 1
+32,normal,1,2,82,,Q-learning seed 1
+33,normal,0,74,120,,Q-learning seed 1
+34,normal,1,0,79,,Q-learning seed 1
+35,normal,0,65,120,,Q-learning seed 1
+36,normal,1,0,79,,Q-learning seed 1
+37,normal,0,82,120,,Q-learning seed 1
+38,normal,0,0,120,,Q-learning seed 1
+39,normal,0,0,120,,Q-learning seed 1
+40,normal,0,110,120,,Q-learning seed 1
+41,normal,1,1,83,,Q-learning seed 1
+42,normal,0,73,120,,Q-learning seed 1
+43,normal,0,105,120,,Q-learning seed 1
+44,normal,1,0,89,,Q-learning seed 1
+45,normal,0,75,120,,Q-learning seed 1
+46,normal,0,71,120,,Q-learning seed 1
+47,normal,0,65,120,,Q-learning seed 1
+48,normal,0,0,120,,Q-learning seed 1
+49,normal,0,95,120,,Q-learning seed 1
+0,noise,0,87,120,,Q-learning seed 1
+1,noise,0,74,120,,Q-learning seed 1
+2,noise,0,116,120,,Q-learning seed 1
+3,noise,0,73,120,,Q-learning seed 1
+4,noise,0,62,120,,Q-learning seed 1
+5,noise,0,106,120,,Q-learning seed 1
+6,noise,0,56,120,,Q-learning seed 1
+7,noise,0,62,120,,Q-learning seed 1
+8,noise,0,73,120,,Q-learning seed 1
+9,noise,0,69,120,,Q-learning seed 1
+10,noise,1,0,80,,Q-learning seed 1
+11,noise,0,72,120,,Q-learning seed 1
+12,noise,0,61,120,,Q-learning seed 1
+13,noise,0,95,120,,Q-learning seed 1
+14,noise,0,91,120,,Q-learning seed 1
+15,noise,0,74,120,,Q-learning seed 1
+16,noise,0,95,120,,Q-learning seed 1
+17,noise,0,64,120,,Q-learning seed 1
+18,noise,1,7,88,,Q-learning seed 1
+19,noise,0,74,120,,Q-learning seed 1
+20,noise,1,9,103,,Q-learning seed 1
+21,noise,0,69,120,,Q-learning seed 1
+22,noise,0,73,120,,Q-learning seed 1
+23,noise,0,117,120,,Q-learning seed 1
+24,noise,0,0,120,,Q-learning seed 1
+25,noise,0,61,120,,Q-learning seed 1
+26,noise,0,74,120,,Q-learning seed 1
+27,noise,0,65,120,,Q-learning seed 1
+28,noise,0,71,120,,Q-learning seed 1
+29,noise,0,57,120,,Q-learning seed 1
+30,noise,0,71,120,,Q-learning seed 1
+31,noise,0,67,120,,Q-learning seed 1
+32,noise,0,69,120,,Q-learning seed 1
+33,noise,0,71,120,,Q-learning seed 1
+34,noise,1,0,80,,Q-learning seed 1
+35,noise,1,3,83,,Q-learning seed 1
+36,noise,1,1,81,,Q-learning seed 1
+37,noise,1,1,83,,Q-learning seed 1
+38,noise,0,0,120,,Q-learning seed 1
+39,noise,0,64,120,,Q-learning seed 1
+40,noise,0,110,120,,Q-learning seed 1
+41,noise,0,73,120,,Q-learning seed 1
+42,noise,0,58,120,,Q-learning seed 1
+43,noise,0,48,120,,Q-learning seed 1
+44,noise,0,60,120,,Q-learning seed 1
+45,noise,0,40,120,,Q-learning seed 1
+46,noise,0,84,120,,Q-learning seed 1
+47,noise,1,3,82,,Q-learning seed 1
+48,noise,0,79,120,,Q-learning seed 1
+49,noise,0,0,120,,Q-learning seed 1
+0,dropout,0,58,120,,Q-learning seed 1
+1,dropout,0,0,120,,Q-learning seed 1
+2,dropout,0,116,120,,Q-learning seed 1
+3,dropout,0,74,120,,Q-learning seed 1
+4,dropout,0,41,120,,Q-learning seed 1
+5,dropout,0,106,120,,Q-learning seed 1
+6,dropout,0,70,120,,Q-learning seed 1
+7,dropout,0,73,120,,Q-learning seed 1
+8,dropout,0,11,120,,Q-learning seed 1
+9,dropout,0,71,120,,Q-learning seed 1
+10,dropout,1,0,80,,Q-learning seed 1
+11,dropout,0,96,120,,Q-learning seed 1
+12,dropout,0,71,120,,Q-learning seed 1
+13,dropout,0,96,120,,Q-learning seed 1
+14,dropout,1,1,81,,Q-learning seed 1
+15,dropout,0,107,120,,Q-learning seed 1
+16,dropout,0,71,120,,Q-learning seed 1
+17,dropout,0,74,120,,Q-learning seed 1
+18,dropout,1,0,82,,Q-learning seed 1
+19,dropout,0,62,120,,Q-learning seed 1
+20,dropout,0,70,120,,Q-learning seed 1
+21,dropout,0,43,120,,Q-learning seed 1
+22,dropout,0,63,120,,Q-learning seed 1
+23,dropout,1,0,79,,Q-learning seed 1
+24,dropout,0,75,120,,Q-learning seed 1
+25,dropout,0,68,120,,Q-learning seed 1
+26,dropout,0,69,120,,Q-learning seed 1
+27,dropout,0,72,120,,Q-learning seed 1
+28,dropout,0,19,120,,Q-learning seed 1
+29,dropout,0,57,120,,Q-learning seed 1
+30,dropout,0,64,120,,Q-learning seed 1
+31,dropout,0,35,120,,Q-learning seed 1
+32,dropout,0,66,120,,Q-learning seed 1
+33,dropout,0,70,120,,Q-learning seed 1
+34,dropout,0,57,120,,Q-learning seed 1
+35,dropout,0,69,120,,Q-learning seed 1
+36,dropout,0,61,120,,Q-learning seed 1
+37,dropout,1,1,81,,Q-learning seed 1
+38,dropout,0,76,120,,Q-learning seed 1
+39,dropout,0,65,120,,Q-learning seed 1
+40,dropout,0,75,120,,Q-learning seed 1
+41,dropout,0,71,120,,Q-learning seed 1
+42,dropout,0,75,120,,Q-learning seed 1
+43,dropout,0,43,120,,Q-learning seed 1
+44,dropout,0,57,120,,Q-learning seed 1
+45,dropout,0,63,120,,Q-learning seed 1
+46,dropout,0,57,120,,Q-learning seed 1
+47,dropout,0,72,120,,Q-learning seed 1
+48,dropout,0,1,120,,Q-learning seed 1
+49,dropout,0,95,120,,Q-learning seed 1
+0,goal_change,0,0,120,,Q-learning seed 1
+1,goal_change,0,8,120,,Q-learning seed 1
+2,goal_change,0,107,120,,Q-learning seed 1
+3,goal_change,0,0,120,,Q-learning seed 1
+4,goal_change,0,31,120,,Q-learning seed 1
+5,goal_change,0,91,120,,Q-learning seed 1
+6,goal_change,0,55,120,,Q-learning seed 1
+7,goal_change,0,0,120,,Q-learning seed 1
+8,goal_change,1,0,120,75.0,Q-learning seed 1
+9,goal_change,0,49,120,,Q-learning seed 1
+10,goal_change,0,70,120,,Q-learning seed 1
+11,goal_change,0,21,120,,Q-learning seed 1
+12,goal_change,0,11,120,,Q-learning seed 1
+13,goal_change,0,42,120,,Q-learning seed 1
+14,goal_change,0,0,120,,Q-learning seed 1
+15,goal_change,0,82,120,,Q-learning seed 1
+16,goal_change,0,34,120,,Q-learning seed 1
+17,goal_change,0,62,120,,Q-learning seed 1
+18,goal_change,0,84,120,,Q-learning seed 1
+19,goal_change,0,2,120,,Q-learning seed 1
+20,goal_change,0,70,120,,Q-learning seed 1
+21,goal_change,0,71,120,,Q-learning seed 1
+22,goal_change,0,32,120,,Q-learning seed 1
+23,goal_change,0,0,120,,Q-learning seed 1
+24,goal_change,0,1,120,,Q-learning seed 1
+25,goal_change,0,41,120,,Q-learning seed 1
+26,goal_change,0,59,120,,Q-learning seed 1
+27,goal_change,0,0,120,,Q-learning seed 1
+28,goal_change,0,0,120,,Q-learning seed 1
+29,goal_change,0,26,120,,Q-learning seed 1
+30,goal_change,0,0,120,,Q-learning seed 1
+31,goal_change,0,17,120,,Q-learning seed 1
+32,goal_change,0,54,120,,Q-learning seed 1
+33,goal_change,0,1,120,,Q-learning seed 1
+34,goal_change,0,15,120,,Q-learning seed 1
+35,goal_change,0,65,120,,Q-learning seed 1
+36,goal_change,1,0,120,75.0,Q-learning seed 1
+37,goal_change,0,34,120,,Q-learning seed 1
+38,goal_change,0,1,120,,Q-learning seed 1
+39,goal_change,0,22,120,,Q-learning seed 1
+40,goal_change,0,77,120,,Q-learning seed 1
+41,goal_change,0,21,120,,Q-learning seed 1
+42,goal_change,0,32,120,,Q-learning seed 1
+43,goal_change,0,34,120,,Q-learning seed 1
+44,goal_change,0,56,120,,Q-learning seed 1
+45,goal_change,0,59,120,,Q-learning seed 1
+46,goal_change,0,1,120,,Q-learning seed 1
+47,goal_change,1,0,120,75.0,Q-learning seed 1
+48,goal_change,0,0,120,,Q-learning seed 1
+49,goal_change,0,95,120,,Q-learning seed 1
+0,normal,1,0,66,,Q-learning seed 2
+1,normal,1,0,69,,Q-learning seed 2
+2,normal,0,116,120,,Q-learning seed 2
+3,normal,1,0,59,,Q-learning seed 2
+4,normal,0,56,120,,Q-learning seed 2
+5,normal,1,3,118,,Q-learning seed 2
+6,normal,1,1,103,,Q-learning seed 2
+7,normal,1,0,63,,Q-learning seed 2
+8,normal,1,0,55,,Q-learning seed 2
+9,normal,0,31,120,,Q-learning seed 2
+10,normal,1,0,53,,Q-learning seed 2
+11,normal,0,96,120,,Q-learning seed 2
+12,normal,1,0,59,,Q-learning seed 2
+13,normal,1,0,55,,Q-learning seed 2
+14,normal,1,0,72,,Q-learning seed 2
+15,normal,1,3,86,,Q-learning seed 2
+16,normal,1,0,60,,Q-learning seed 2
+17,normal,1,0,59,,Q-learning seed 2
+18,normal,1,0,59,,Q-learning seed 2
+19,normal,0,50,120,,Q-learning seed 2
+20,normal,0,92,120,,Q-learning seed 2
+21,normal,0,1,120,,Q-learning seed 2
+22,normal,1,1,62,,Q-learning seed 2
+23,normal,1,0,59,,Q-learning seed 2
+24,normal,0,107,120,,Q-learning seed 2
+25,normal,0,0,120,,Q-learning seed 2
+26,normal,0,0,120,,Q-learning seed 2
+27,normal,0,104,120,,Q-learning seed 2
+28,normal,1,0,54,,Q-learning seed 2
+29,normal,1,7,100,,Q-learning seed 2
+30,normal,1,0,53,,Q-learning seed 2
+31,normal,1,0,58,,Q-learning seed 2
+32,normal,1,5,70,,Q-learning seed 2
+33,normal,1,0,53,,Q-learning seed 2
+34,normal,0,81,120,,Q-learning seed 2
+35,normal,1,0,56,,Q-learning seed 2
+36,normal,1,0,73,,Q-learning seed 2
+37,normal,1,0,62,,Q-learning seed 2
+38,normal,1,3,89,,Q-learning seed 2
+39,normal,0,70,120,,Q-learning seed 2
+40,normal,1,0,57,,Q-learning seed 2
+41,normal,0,1,120,,Q-learning seed 2
+42,normal,1,4,104,,Q-learning seed 2
+43,normal,0,99,120,,Q-learning seed 2
+44,normal,1,0,55,,Q-learning seed 2
+45,normal,0,1,120,,Q-learning seed 2
+46,normal,1,0,66,,Q-learning seed 2
+47,normal,1,0,60,,Q-learning seed 2
+48,normal,1,0,58,,Q-learning seed 2
+49,normal,1,0,64,,Q-learning seed 2
+0,noise,1,0,66,,Q-learning seed 2
+1,noise,1,0,69,,Q-learning seed 2
+2,noise,0,116,120,,Q-learning seed 2
+3,noise,1,0,59,,Q-learning seed 2
+4,noise,0,62,120,,Q-learning seed 2
+5,noise,1,1,56,,Q-learning seed 2
+6,noise,0,25,120,,Q-learning seed 2
+7,noise,1,0,64,,Q-learning seed 2
+8,noise,1,0,55,,Q-learning seed 2
+9,noise,0,2,120,,Q-learning seed 2
+10,noise,1,0,53,,Q-learning seed 2
+11,noise,0,3,120,,Q-learning seed 2
+12,noise,1,4,107,,Q-learning seed 2
+13,noise,1,0,55,,Q-learning seed 2
+14,noise,1,0,72,,Q-learning seed 2
+15,noise,0,92,120,,Q-learning seed 2
+16,noise,1,0,60,,Q-learning seed 2
+17,noise,1,0,57,,Q-learning seed 2
+18,noise,1,1,74,,Q-learning seed 2
+19,noise,1,0,72,,Q-learning seed 2
+20,noise,1,0,53,,Q-learning seed 2
+21,noise,0,21,120,,Q-learning seed 2
+22,noise,1,0,59,,Q-learning seed 2
+23,noise,1,0,60,,Q-learning seed 2
+24,noise,1,0,66,,Q-learning seed 2
+25,noise,0,3,120,,Q-learning seed 2
+26,noise,0,53,120,,Q-learning seed 2
+27,noise,0,27,120,,Q-learning seed 2
+28,noise,1,0,54,,Q-learning seed 2
+29,noise,0,100,120,,Q-learning seed 2
+30,noise,1,0,53,,Q-learning seed 2
+31,noise,1,0,60,,Q-learning seed 2
+32,noise,1,5,70,,Q-learning seed 2
+33,noise,1,0,54,,Q-learning seed 2
+34,noise,1,11,114,,Q-learning seed 2
+35,noise,1,0,57,,Q-learning seed 2
+36,noise,1,2,109,,Q-learning seed 2
+37,noise,0,93,120,,Q-learning seed 2
+38,noise,1,0,66,,Q-learning seed 2
+39,noise,0,57,120,,Q-learning seed 2
+40,noise,1,0,57,,Q-learning seed 2
+41,noise,0,1,120,,Q-learning seed 2
+42,noise,1,5,89,,Q-learning seed 2
+43,noise,1,4,75,,Q-learning seed 2
+44,noise,1,0,55,,Q-learning seed 2
+45,noise,0,1,120,,Q-learning seed 2
+46,noise,1,0,66,,Q-learning seed 2
+47,noise,1,0,60,,Q-learning seed 2
+48,noise,1,0,58,,Q-learning seed 2
+49,noise,1,1,63,,Q-learning seed 2
+0,dropout,1,0,65,,Q-learning seed 2
+1,dropout,1,2,73,,Q-learning seed 2
+2,dropout,1,6,89,,Q-learning seed 2
+3,dropout,1,2,61,,Q-learning seed 2
+4,dropout,0,27,120,,Q-learning seed 2
+5,dropout,0,6,120,,Q-learning seed 2
+6,dropout,1,5,90,,Q-learning seed 2
+7,dropout,1,0,62,,Q-learning seed 2
+8,dropout,1,0,55,,Q-learning seed 2
+9,dropout,0,30,120,,Q-learning seed 2
+10,dropout,1,0,53,,Q-learning seed 2
+11,dropout,1,0,55,,Q-learning seed 2
+12,dropout,1,0,58,,Q-learning seed 2
+13,dropout,1,0,54,,Q-learning seed 2
+14,dropout,1,0,55,,Q-learning seed 2
+15,dropout,1,0,54,,Q-learning seed 2
+16,dropout,1,0,59,,Q-learning seed 2
+17,dropout,1,0,59,,Q-learning seed 2
+18,dropout,1,9,82,,Q-learning seed 2
+19,dropout,1,0,71,,Q-learning seed 2
+20,dropout,1,0,61,,Q-learning seed 2
+21,dropout,0,7,120,,Q-learning seed 2
+22,dropout,1,1,62,,Q-learning seed 2
+23,dropout,1,0,59,,Q-learning seed 2
+24,dropout,1,2,68,,Q-learning seed 2
+25,dropout,1,0,55,,Q-learning seed 2
+26,dropout,0,2,120,,Q-learning seed 2
+27,dropout,1,12,71,,Q-learning seed 2
+28,dropout,1,0,54,,Q-learning seed 2
+29,dropout,1,25,116,,Q-learning seed 2
+30,dropout,1,0,53,,Q-learning seed 2
+31,dropout,1,0,60,,Q-learning seed 2
+32,dropout,1,6,62,,Q-learning seed 2
+33,dropout,1,0,53,,Q-learning seed 2
+34,dropout,1,7,85,,Q-learning seed 2
+35,dropout,1,0,56,,Q-learning seed 2
+36,dropout,1,2,61,,Q-learning seed 2
+37,dropout,1,0,61,,Q-learning seed 2
+38,dropout,1,4,92,,Q-learning seed 2
+39,dropout,0,1,120,,Q-learning seed 2
+40,dropout,1,0,56,,Q-learning seed 2
+41,dropout,0,6,120,,Q-learning seed 2
+42,dropout,1,6,91,,Q-learning seed 2
+43,dropout,1,7,98,,Q-learning seed 2
+44,dropout,1,0,55,,Q-learning seed 2
+45,dropout,1,10,115,,Q-learning seed 2
+46,dropout,1,0,66,,Q-learning seed 2
+47,dropout,1,0,60,,Q-learning seed 2
+48,dropout,1,0,57,,Q-learning seed 2
+49,dropout,1,3,78,,Q-learning seed 2
+0,goal_change,0,8,120,,Q-learning seed 2
+1,goal_change,0,1,120,,Q-learning seed 2
+2,goal_change,0,116,120,,Q-learning seed 2
+3,goal_change,1,0,85,40.0,Q-learning seed 2
+4,goal_change,0,60,120,,Q-learning seed 2
+5,goal_change,1,0,83,38.0,Q-learning seed 2
+6,goal_change,1,0,102,57.0,Q-learning seed 2
+7,goal_change,1,0,98,53.0,Q-learning seed 2
+8,goal_change,0,1,120,,Q-learning seed 2
+9,goal_change,0,1,120,,Q-learning seed 2
+10,goal_change,0,4,120,,Q-learning seed 2
+11,goal_change,0,96,120,,Q-learning seed 2
+12,goal_change,1,0,97,52.0,Q-learning seed 2
+13,goal_change,1,0,92,47.0,Q-learning seed 2
+14,goal_change,1,0,104,59.0,Q-learning seed 2
+15,goal_change,1,3,75,30.0,Q-learning seed 2
+16,goal_change,1,0,81,36.0,Q-learning seed 2
+17,goal_change,1,0,83,38.0,Q-learning seed 2
+18,goal_change,1,0,81,36.0,Q-learning seed 2
+19,goal_change,0,28,120,,Q-learning seed 2
+20,goal_change,1,19,92,47.0,Q-learning seed 2
+21,goal_change,0,49,120,,Q-learning seed 2
+22,goal_change,1,1,83,38.0,Q-learning seed 2
+23,goal_change,1,0,91,46.0,Q-learning seed 2
+24,goal_change,0,107,120,,Q-learning seed 2
+25,goal_change,0,1,120,,Q-learning seed 2
+26,goal_change,0,19,120,,Q-learning seed 2
+27,goal_change,1,29,80,35.0,Q-learning seed 2
+28,goal_change,1,0,91,46.0,Q-learning seed 2
+29,goal_change,1,1,101,56.0,Q-learning seed 2
+30,goal_change,1,0,86,41.0,Q-learning seed 2
+31,goal_change,1,0,85,40.0,Q-learning seed 2
+32,goal_change,1,5,74,29.0,Q-learning seed 2
+33,goal_change,1,0,83,38.0,Q-learning seed 2
+34,goal_change,0,81,120,,Q-learning seed 2
+35,goal_change,1,0,93,48.0,Q-learning seed 2
+36,goal_change,1,1,103,58.0,Q-learning seed 2
+37,goal_change,1,0,92,47.0,Q-learning seed 2
+38,goal_change,0,52,120,,Q-learning seed 2
+39,goal_change,0,70,120,,Q-learning seed 2
+40,goal_change,0,66,120,,Q-learning seed 2
+41,goal_change,1,1,99,54.0,Q-learning seed 2
+42,goal_change,1,4,88,43.0,Q-learning seed 2
+43,goal_change,0,99,120,,Q-learning seed 2
+44,goal_change,0,6,120,,Q-learning seed 2
+45,goal_change,0,3,120,,Q-learning seed 2
+46,goal_change,1,0,94,49.0,Q-learning seed 2
+47,goal_change,1,0,88,43.0,Q-learning seed 2
+48,goal_change,1,0,87,42.0,Q-learning seed 2
+49,goal_change,1,0,93,48.0,Q-learning seed 2

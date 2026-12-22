@@ -1,0 +1,17 @@
+scenario,agent,reference,paired_maps,success_difference_pp,bootstrap_ci_low_pp,bootstrap_ci_high_pp,bootstrap_samples,bootstrap_seed
+normal,Q-learning seed 0,Reactive,50,76.0,64.0,86.0,5000,2026
+normal,Q-learning seed 1,Reactive,50,8.0,-10.0,26.0,5000,2026
+normal,Q-learning seed 2,Reactive,50,48.0,30.0,64.0,5000,2026
+normal,Vector field,Reactive,50,80.0,68.0,90.0,5000,2026
+noise,Q-learning seed 0,Reactive,50,78.0,66.0,88.0,5000,2026
+noise,Q-learning seed 1,Reactive,50,-4.0,-18.0,10.0,5000,2026
+noise,Q-learning seed 2,Reactive,50,50.0,32.0,66.0,5000,2026
+noise,Vector field,Reactive,50,80.0,68.0,90.0,5000,2026
+dropout,Q-learning seed 0,Reactive,50,76.0,64.0,88.0,5000,2026
+dropout,Q-learning seed 1,Reactive,50,-10.0,-24.0,4.0,5000,2026
+dropout,Q-learning seed 2,Reactive,50,66.0,52.0,80.0,5000,2026
+dropout,Vector field,Reactive,50,80.0,68.0,90.0,5000,2026
+goal_change,Q-learning seed 0,Reactive,50,64.0,50.0,78.0,5000,2026
+goal_change,Q-learning seed 1,Reactive,50,-12.0,-26.0,0.0,5000,2026
+goal_change,Q-learning seed 2,Reactive,50,42.0,26.0,57.99999999999999,5000,2026
+goal_change,Vector field,Reactive,50,82.0,70.0,92.0,5000,2026

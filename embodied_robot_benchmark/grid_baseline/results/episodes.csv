@@ -1,0 +1,1201 @@
+seed,scenario,success,collisions,steps,recovery_steps,goal_changed,agent
+0,normal,1,0,22,,0,A* replanning
+1,normal,1,0,22,,0,A* replanning
+2,normal,1,0,22,,0,A* replanning
+3,normal,1,0,22,,0,A* replanning
+4,normal,1,0,22,,0,A* replanning
+5,normal,1,0,22,,0,A* replanning
+6,normal,1,0,22,,0,A* replanning
+7,normal,1,0,22,,0,A* replanning
+8,normal,1,0,22,,0,A* replanning
+9,normal,1,0,22,,0,A* replanning
+10,normal,1,0,22,,0,A* replanning
+11,normal,1,0,22,,0,A* replanning
+12,normal,1,0,22,,0,A* replanning
+13,normal,1,0,22,,0,A* replanning
+14,normal,1,0,22,,0,A* replanning
+15,normal,1,0,22,,0,A* replanning
+16,normal,1,0,22,,0,A* replanning
+17,normal,1,0,22,,0,A* replanning
+18,normal,1,0,22,,0,A* replanning
+19,normal,1,0,22,,0,A* replanning
+20,normal,1,0,22,,0,A* replanning
+21,normal,1,0,22,,0,A* replanning
+22,normal,1,0,22,,0,A* replanning
+23,normal,1,0,22,,0,A* replanning
+24,normal,1,0,22,,0,A* replanning
+25,normal,1,0,22,,0,A* replanning
+26,normal,1,0,22,,0,A* replanning
+27,normal,1,0,22,,0,A* replanning
+28,normal,1,0,22,,0,A* replanning
+29,normal,1,0,22,,0,A* replanning
+30,normal,1,0,22,,0,A* replanning
+31,normal,1,0,22,,0,A* replanning
+32,normal,1,0,22,,0,A* replanning
+33,normal,1,0,22,,0,A* replanning
+34,normal,1,0,22,,0,A* replanning
+35,normal,1,0,22,,0,A* replanning
+36,normal,1,0,22,,0,A* replanning
+37,normal,1,0,22,,0,A* replanning
+38,normal,1,0,22,,0,A* replanning
+39,normal,1,0,22,,0,A* replanning
+40,normal,1,0,22,,0,A* replanning
+41,normal,1,0,22,,0,A* replanning
+42,normal,1,0,22,,0,A* replanning
+43,normal,1,0,22,,0,A* replanning
+44,normal,1,0,22,,0,A* replanning
+45,normal,1,0,22,,0,A* replanning
+46,normal,1,0,26,,0,A* replanning
+47,normal,1,0,22,,0,A* replanning
+48,normal,1,0,22,,0,A* replanning
+49,normal,1,0,22,,0,A* replanning
+50,normal,1,0,22,,0,A* replanning
+51,normal,1,0,22,,0,A* replanning
+52,normal,1,0,22,,0,A* replanning
+53,normal,1,0,24,,0,A* replanning
+54,normal,1,0,22,,0,A* replanning
+55,normal,1,0,22,,0,A* replanning
+56,normal,1,0,22,,0,A* replanning
+57,normal,1,0,22,,0,A* replanning
+58,normal,1,0,22,,0,A* replanning
+59,normal,1,0,22,,0,A* replanning
+60,normal,1,0,22,,0,A* replanning
+61,normal,1,0,22,,0,A* replanning
+62,normal,1,0,22,,0,A* replanning
+63,normal,1,0,22,,0,A* replanning
+64,normal,1,0,22,,0,A* replanning
+65,normal,1,0,22,,0,A* replanning
+66,normal,1,0,22,,0,A* replanning
+67,normal,1,0,22,,0,A* replanning
+68,normal,1,0,22,,0,A* replanning
+69,normal,1,0,22,,0,A* replanning
+70,normal,1,0,22,,0,A* replanning
+71,normal,1,0,22,,0,A* replanning
+72,normal,1,0,22,,0,A* replanning
+73,normal,1,0,22,,0,A* replanning
+74,normal,1,0,22,,0,A* replanning
+75,normal,1,0,22,,0,A* replanning
+76,normal,1,0,22,,0,A* replanning
+77,normal,1,0,22,,0,A* replanning
+78,normal,1,0,22,,0,A* replanning
+79,normal,1,0,22,,0,A* replanning
+80,normal,1,0,22,,0,A* replanning
+81,normal,1,0,22,,0,A* replanning
+82,normal,1,0,22,,0,A* replanning
+83,normal,1,0,22,,0,A* replanning
+84,normal,1,0,22,,0,A* replanning
+85,normal,1,0,22,,0,A* replanning
+86,normal,1,0,22,,0,A* replanning
+87,normal,1,0,22,,0,A* replanning
+88,normal,1,0,22,,0,A* replanning
+89,normal,1,0,22,,0,A* replanning
+90,normal,1,0,22,,0,A* replanning
+91,normal,1,0,22,,0,A* replanning
+92,normal,1,0,22,,0,A* replanning
+93,normal,1,0,22,,0,A* replanning
+94,normal,1,0,22,,0,A* replanning
+95,normal,1,0,22,,0,A* replanning
+96,normal,1,0,22,,0,A* replanning
+97,normal,1,0,22,,0,A* replanning
+98,normal,1,0,22,,0,A* replanning
+99,normal,1,0,22,,0,A* replanning
+0,noise,1,1,23,,0,A* replanning
+1,noise,1,1,26,,0,A* replanning
+2,noise,1,1,28,,0,A* replanning
+3,noise,1,3,27,,0,A* replanning
+4,noise,1,2,24,,0,A* replanning
+5,noise,1,2,31,,0,A* replanning
+6,noise,1,0,26,,0,A* replanning
+7,noise,1,0,22,,0,A* replanning
+8,noise,1,0,25,,0,A* replanning
+9,noise,1,5,32,,0,A* replanning
+10,noise,1,1,28,,0,A* replanning
+11,noise,1,2,28,,0,A* replanning
+12,noise,1,2,33,,0,A* replanning
+13,noise,1,1,24,,0,A* replanning
+14,noise,1,1,27,,0,A* replanning
+15,noise,1,3,29,,0,A* replanning
+16,noise,1,3,31,,0,A* replanning
+17,noise,1,0,24,,0,A* replanning
+18,noise,1,0,28,,0,A* replanning
+19,noise,1,1,25,,0,A* replanning
+20,noise,1,1,24,,0,A* replanning
+21,noise,1,1,25,,0,A* replanning
+22,noise,1,8,38,,0,A* replanning
+23,noise,1,3,32,,0,A* replanning
+24,noise,1,4,34,,0,A* replanning
+25,noise,1,2,26,,0,A* replanning
+26,noise,1,0,23,,0,A* replanning
+27,noise,1,0,28,,0,A* replanning
+28,noise,1,1,25,,0,A* replanning
+29,noise,1,2,31,,0,A* replanning
+30,noise,1,1,32,,0,A* replanning
+31,noise,1,0,26,,0,A* replanning
+32,noise,1,2,32,,0,A* replanning
+33,noise,1,1,25,,0,A* replanning
+34,noise,1,0,26,,0,A* replanning
+35,noise,1,3,30,,0,A* replanning
+36,noise,1,3,49,,0,A* replanning
+37,noise,1,2,27,,0,A* replanning
+38,noise,1,0,23,,0,A* replanning
+39,noise,1,0,26,,0,A* replanning
+40,noise,1,1,28,,0,A* replanning
+41,noise,1,4,30,,0,A* replanning
+42,noise,1,3,35,,0,A* replanning
+43,noise,1,3,29,,0,A* replanning
+44,noise,1,0,27,,0,A* replanning
+45,noise,1,1,28,,0,A* replanning
+46,noise,1,3,37,,0,A* replanning
+47,noise,1,3,28,,0,A* replanning
+48,noise,1,0,25,,0,A* replanning
+49,noise,1,0,38,,0,A* replanning
+50,noise,1,2,29,,0,A* replanning
+51,noise,1,2,26,,0,A* replanning
+52,noise,1,1,26,,0,A* replanning
+53,noise,1,2,36,,0,A* replanning
+54,noise,1,2,25,,0,A* replanning
+55,noise,1,1,32,,0,A* replanning
+56,noise,1,3,30,,0,A* replanning
+57,noise,1,5,38,,0,A* replanning
+58,noise,1,1,31,,0,A* replanning
+59,noise,1,3,25,,0,A* replanning
+60,noise,1,0,26,,0,A* replanning
+61,noise,1,1,25,,0,A* replanning
+62,noise,1,0,22,,0,A* replanning
+63,noise,1,1,28,,0,A* replanning
+64,noise,1,3,27,,0,A* replanning
+65,noise,1,3,33,,0,A* replanning
+66,noise,1,2,30,,0,A* replanning
+67,noise,1,1,25,,0,A* replanning
+68,noise,1,2,24,,0,A* replanning
+69,noise,1,3,33,,0,A* replanning
+70,noise,1,2,31,,0,A* replanning
+71,noise,1,2,27,,0,A* replanning
+72,noise,1,0,23,,0,A* replanning
+73,noise,1,0,26,,0,A* replanning
+74,noise,1,1,25,,0,A* replanning
+75,noise,1,1,24,,0,A* replanning
+76,noise,1,3,41,,0,A* replanning
+77,noise,1,2,28,,0,A* replanning
+78,noise,1,2,27,,0,A* replanning
+79,noise,1,3,37,,0,A* replanning
+80,noise,1,1,25,,0,A* replanning
+81,noise,1,1,29,,0,A* replanning
+82,noise,1,2,26,,0,A* replanning
+83,noise,1,2,28,,0,A* replanning
+84,noise,1,0,23,,0,A* replanning
+85,noise,1,0,40,,0,A* replanning
+86,noise,1,1,27,,0,A* replanning
+87,noise,1,1,23,,0,A* replanning
+88,noise,1,1,31,,0,A* replanning
+89,noise,1,2,26,,0,A* replanning
+90,noise,1,2,27,,0,A* replanning
+91,noise,1,3,38,,0,A* replanning
+92,noise,1,4,26,,0,A* replanning
+93,noise,1,2,25,,0,A* replanning
+94,noise,1,3,38,,0,A* replanning
+95,noise,1,5,34,,0,A* replanning
+96,noise,1,0,29,,0,A* replanning
+97,noise,1,0,24,,0,A* replanning
+98,noise,1,1,27,,0,A* replanning
+99,noise,1,3,27,,0,A* replanning
+0,partial,1,0,24,,0,A* replanning
+1,partial,1,0,26,,0,A* replanning
+2,partial,1,0,24,,0,A* replanning
+3,partial,1,0,22,,0,A* replanning
+4,partial,1,0,24,,0,A* replanning
+5,partial,0,0,100,,0,A* replanning
+6,partial,1,0,24,,0,A* replanning
+7,partial,1,0,24,,0,A* replanning
+8,partial,0,0,100,,0,A* replanning
+9,partial,1,0,24,,0,A* replanning
+10,partial,0,0,100,,0,A* replanning
+11,partial,0,0,100,,0,A* replanning
+12,partial,0,0,100,,0,A* replanning
+13,partial,1,0,24,,0,A* replanning
+14,partial,1,0,24,,0,A* replanning
+15,partial,1,0,22,,0,A* replanning
+16,partial,1,0,22,,0,A* replanning
+17,partial,0,0,100,,0,A* replanning
+18,partial,1,0,22,,0,A* replanning
+19,partial,0,0,100,,0,A* replanning
+20,partial,0,0,100,,0,A* replanning
+21,partial,1,0,22,,0,A* replanning
+22,partial,0,0,100,,0,A* replanning
+23,partial,1,0,24,,0,A* replanning
+24,partial,1,0,26,,0,A* replanning
+25,partial,1,0,26,,0,A* replanning
+26,partial,0,0,100,,0,A* replanning
+27,partial,1,0,24,,0,A* replanning
+28,partial,1,0,24,,0,A* replanning
+29,partial,0,0,100,,0,A* replanning
+30,partial,1,0,24,,0,A* replanning
+31,partial,1,0,22,,0,A* replanning
+32,partial,0,0,100,,0,A* replanning
+33,partial,1,0,24,,0,A* replanning
+34,partial,0,0,100,,0,A* replanning
+35,partial,0,0,100,,0,A* replanning
+36,partial,0,0,100,,0,A* replanning
+37,partial,1,0,22,,0,A* replanning
+38,partial,0,0,100,,0,A* replanning
+39,partial,1,0,22,,0,A* replanning
+40,partial,0,0,100,,0,A* replanning
+41,partial,0,0,100,,0,A* replanning
+42,partial,0,0,100,,0,A* replanning
+43,partial,0,0,100,,0,A* replanning
+44,partial,1,0,24,,0,A* replanning
+45,partial,0,0,100,,0,A* replanning
+46,partial,0,0,100,,0,A* replanning
+47,partial,0,0,100,,0,A* replanning
+48,partial,0,0,100,,0,A* replanning
+49,partial,1,0,26,,0,A* replanning
+50,partial,0,0,100,,0,A* replanning
+51,partial,1,0,24,,0,A* replanning
+52,partial,1,0,24,,0,A* replanning
+53,partial,0,0,100,,0,A* replanning
+54,partial,0,0,100,,0,A* replanning
+55,partial,0,0,100,,0,A* replanning
+56,partial,1,0,24,,0,A* replanning
+57,partial,0,0,100,,0,A* replanning
+58,partial,0,0,100,,0,A* replanning
+59,partial,1,0,22,,0,A* replanning
+60,partial,1,0,22,,0,A* replanning
+61,partial,0,0,100,,0,A* replanning
+62,partial,0,0,100,,0,A* replanning
+63,partial,0,0,100,,0,A* replanning
+64,partial,0,0,100,,0,A* replanning
+65,partial,0,0,100,,0,A* replanning
+66,partial,1,0,22,,0,A* replanning
+67,partial,1,0,22,,0,A* replanning
+68,partial,1,0,24,,0,A* replanning
+69,partial,1,0,22,,0,A* replanning
+70,partial,0,0,100,,0,A* replanning
+71,partial,1,0,26,,0,A* replanning
+72,partial,1,0,22,,0,A* replanning
+73,partial,1,0,24,,0,A* replanning
+74,partial,0,0,100,,0,A* replanning
+75,partial,1,0,24,,0,A* replanning
+76,partial,0,0,100,,0,A* replanning
+77,partial,0,0,100,,0,A* replanning
+78,partial,0,0,100,,0,A* replanning
+79,partial,1,0,26,,0,A* replanning
+80,partial,1,0,22,,0,A* replanning
+81,partial,1,0,22,,0,A* replanning
+82,partial,1,0,22,,0,A* replanning
+83,partial,1,0,24,,0,A* replanning
+84,partial,0,0,100,,0,A* replanning
+85,partial,1,0,22,,0,A* replanning
+86,partial,1,0,22,,0,A* replanning
+87,partial,0,0,100,,0,A* replanning
+88,partial,0,0,100,,0,A* replanning
+89,partial,1,0,24,,0,A* replanning
+90,partial,0,0,100,,0,A* replanning
+91,partial,0,0,100,,0,A* replanning
+92,partial,1,0,22,,0,A* replanning
+93,partial,1,0,24,,0,A* replanning
+94,partial,0,0,100,,0,A* replanning
+95,partial,0,0,100,,0,A* replanning
+96,partial,1,0,22,,0,A* replanning
+97,partial,1,0,24,,0,A* replanning
+98,partial,1,0,22,,0,A* replanning
+99,partial,1,0,22,,0,A* replanning
+0,goal_change,1,0,17,5.0,1,A* replanning
+1,goal_change,1,0,21,9.0,1,A* replanning
+2,goal_change,1,0,15,3.0,1,A* replanning
+3,goal_change,1,0,17,5.0,1,A* replanning
+4,goal_change,1,0,15,3.0,1,A* replanning
+5,goal_change,1,0,19,7.0,1,A* replanning
+6,goal_change,1,0,19,7.0,1,A* replanning
+7,goal_change,1,0,21,9.0,1,A* replanning
+8,goal_change,1,0,21,9.0,1,A* replanning
+9,goal_change,1,0,17,5.0,1,A* replanning
+10,goal_change,1,0,19,7.0,1,A* replanning
+11,goal_change,1,0,19,7.0,1,A* replanning
+12,goal_change,1,0,27,15.0,1,A* replanning
+13,goal_change,1,0,23,11.0,1,A* replanning
+14,goal_change,1,0,19,7.0,1,A* replanning
+15,goal_change,1,0,19,7.0,1,A* replanning
+16,goal_change,1,0,19,7.0,1,A* replanning
+17,goal_change,1,0,19,7.0,1,A* replanning
+18,goal_change,1,0,15,3.0,1,A* replanning
+19,goal_change,1,0,23,11.0,1,A* replanning
+20,goal_change,1,0,23,11.0,1,A* replanning
+21,goal_change,1,0,15,3.0,1,A* replanning
+22,goal_change,1,0,23,11.0,1,A* replanning
+23,goal_change,1,0,17,5.0,1,A* replanning
+24,goal_change,1,0,17,5.0,1,A* replanning
+25,goal_change,1,0,15,3.0,1,A* replanning
+26,goal_change,1,0,19,7.0,1,A* replanning
+27,goal_change,1,0,19,7.0,1,A* replanning
+28,goal_change,1,0,19,7.0,1,A* replanning
+29,goal_change,1,0,17,5.0,1,A* replanning
+30,goal_change,1,0,15,3.0,1,A* replanning
+31,goal_change,1,0,19,7.0,1,A* replanning
+32,goal_change,1,0,21,9.0,1,A* replanning
+33,goal_change,1,0,17,5.0,1,A* replanning
+34,goal_change,1,0,17,5.0,1,A* replanning
+35,goal_change,1,0,23,11.0,1,A* replanning
+36,goal_change,1,0,23,11.0,1,A* replanning
+37,goal_change,1,0,23,11.0,1,A* replanning
+38,goal_change,1,0,21,9.0,1,A* replanning
+39,goal_change,1,0,17,5.0,1,A* replanning
+40,goal_change,1,0,17,5.0,1,A* replanning
+41,goal_change,1,0,17,5.0,1,A* replanning
+42,goal_change,1,0,17,5.0,1,A* replanning
+43,goal_change,1,0,21,9.0,1,A* replanning
+44,goal_change,1,0,19,7.0,1,A* replanning
+45,goal_change,1,0,23,11.0,1,A* replanning
+46,goal_change,1,0,23,11.0,1,A* replanning
+47,goal_change,1,0,21,9.0,1,A* replanning
+48,goal_change,1,0,19,7.0,1,A* replanning
+49,goal_change,1,0,17,5.0,1,A* replanning
+50,goal_change,1,0,21,9.0,1,A* replanning
+51,goal_change,1,0,15,3.0,1,A* replanning
+52,goal_change,1,0,15,3.0,1,A* replanning
+53,goal_change,1,0,21,9.0,1,A* replanning
+54,goal_change,1,0,23,11.0,1,A* replanning
+55,goal_change,1,0,23,11.0,1,A* replanning
+56,goal_change,1,0,17,5.0,1,A* replanning
+57,goal_change,1,0,19,7.0,1,A* replanning
+58,goal_change,1,0,19,7.0,1,A* replanning
+59,goal_change,1,0,19,7.0,1,A* replanning
+60,goal_change,1,0,17,5.0,1,A* replanning
+61,goal_change,1,0,17,5.0,1,A* replanning
+62,goal_change,1,0,21,9.0,1,A* replanning
+63,goal_change,1,0,19,7.0,1,A* replanning
+64,goal_change,1,0,19,7.0,1,A* replanning
+65,goal_change,1,0,23,11.0,1,A* replanning
+66,goal_change,1,0,15,3.0,1,A* replanning
+67,goal_change,1,0,13,1.0,1,A* replanning
+68,goal_change,1,0,19,7.0,1,A* replanning
+69,goal_change,1,0,15,3.0,1,A* replanning
+70,goal_change,1,0,19,7.0,1,A* replanning
+71,goal_change,1,0,17,5.0,1,A* replanning
+72,goal_change,1,0,19,7.0,1,A* replanning
+73,goal_change,1,0,17,5.0,1,A* replanning
+74,goal_change,1,0,19,7.0,1,A* replanning
+75,goal_change,1,0,17,5.0,1,A* replanning
+76,goal_change,1,0,25,13.0,1,A* replanning
+77,goal_change,1,0,21,9.0,1,A* replanning
+78,goal_change,1,0,21,9.0,1,A* replanning
+79,goal_change,1,0,21,9.0,1,A* replanning
+80,goal_change,1,0,17,5.0,1,A* replanning
+81,goal_change,1,0,19,7.0,1,A* replanning
+82,goal_change,1,0,15,3.0,1,A* replanning
+83,goal_change,1,0,17,5.0,1,A* replanning
+84,goal_change,1,0,17,5.0,1,A* replanning
+85,goal_change,1,0,13,1.0,1,A* replanning
+86,goal_change,1,0,21,9.0,1,A* replanning
+87,goal_change,1,0,19,7.0,1,A* replanning
+88,goal_change,1,0,19,7.0,1,A* replanning
+89,goal_change,1,0,21,9.0,1,A* replanning
+90,goal_change,1,0,23,11.0,1,A* replanning
+91,goal_change,1,0,23,11.0,1,A* replanning
+92,goal_change,1,0,21,9.0,1,A* replanning
+93,goal_change,1,0,21,9.0,1,A* replanning
+94,goal_change,1,0,29,17.0,1,A* replanning
+95,goal_change,1,0,21,9.0,1,A* replanning
+96,goal_change,1,0,17,5.0,1,A* replanning
+97,goal_change,1,0,19,7.0,1,A* replanning
+98,goal_change,1,0,19,7.0,1,A* replanning
+99,goal_change,1,0,13,1.0,1,A* replanning
+0,normal,1,0,22,,0,A* with memory
+1,normal,1,0,22,,0,A* with memory
+2,normal,1,0,22,,0,A* with memory
+3,normal,1,0,22,,0,A* with memory
+4,normal,1,0,22,,0,A* with memory
+5,normal,1,0,22,,0,A* with memory
+6,normal,1,0,22,,0,A* with memory
+7,normal,1,0,22,,0,A* with memory
+8,normal,1,0,22,,0,A* with memory
+9,normal,1,0,22,,0,A* with memory
+10,normal,1,0,22,,0,A* with memory
+11,normal,1,0,22,,0,A* with memory
+12,normal,1,0,22,,0,A* with memory
+13,normal,1,0,22,,0,A* with memory
+14,normal,1,0,22,,0,A* with memory
+15,normal,1,0,22,,0,A* with memory
+16,normal,1,0,22,,0,A* with memory
+17,normal,1,0,22,,0,A* with memory
+18,normal,1,0,22,,0,A* with memory
+19,normal,1,0,22,,0,A* with memory
+20,normal,1,0,22,,0,A* with memory
+21,normal,1,0,22,,0,A* with memory
+22,normal,1,0,22,,0,A* with memory
+23,normal,1,0,22,,0,A* with memory
+24,normal,1,0,22,,0,A* with memory
+25,normal,1,0,22,,0,A* with memory
+26,normal,1,0,22,,0,A* with memory
+27,normal,1,0,22,,0,A* with memory
+28,normal,1,0,22,,0,A* with memory
+29,normal,1,0,22,,0,A* with memory
+30,normal,1,0,22,,0,A* with memory
+31,normal,1,0,22,,0,A* with memory
+32,normal,1,0,22,,0,A* with memory
+33,normal,1,0,22,,0,A* with memory
+34,normal,1,0,22,,0,A* with memory
+35,normal,1,0,22,,0,A* with memory
+36,normal,1,0,22,,0,A* with memory
+37,normal,1,0,22,,0,A* with memory
+38,normal,1,0,22,,0,A* with memory
+39,normal,1,0,22,,0,A* with memory
+40,normal,1,0,22,,0,A* with memory
+41,normal,1,0,22,,0,A* with memory
+42,normal,1,0,22,,0,A* with memory
+43,normal,1,0,22,,0,A* with memory
+44,normal,1,0,22,,0,A* with memory
+45,normal,1,0,22,,0,A* with memory
+46,normal,1,0,26,,0,A* with memory
+47,normal,1,0,22,,0,A* with memory
+48,normal,1,0,22,,0,A* with memory
+49,normal,1,0,22,,0,A* with memory
+50,normal,1,0,22,,0,A* with memory
+51,normal,1,0,22,,0,A* with memory
+52,normal,1,0,22,,0,A* with memory
+53,normal,1,0,24,,0,A* with memory
+54,normal,1,0,22,,0,A* with memory
+55,normal,1,0,22,,0,A* with memory
+56,normal,1,0,22,,0,A* with memory
+57,normal,1,0,22,,0,A* with memory
+58,normal,1,0,22,,0,A* with memory
+59,normal,1,0,22,,0,A* with memory
+60,normal,1,0,22,,0,A* with memory
+61,normal,1,0,22,,0,A* with memory
+62,normal,1,0,22,,0,A* with memory
+63,normal,1,0,22,,0,A* with memory
+64,normal,1,0,22,,0,A* with memory
+65,normal,1,0,22,,0,A* with memory
+66,normal,1,0,22,,0,A* with memory
+67,normal,1,0,22,,0,A* with memory
+68,normal,1,0,22,,0,A* with memory
+69,normal,1,0,22,,0,A* with memory
+70,normal,1,0,22,,0,A* with memory
+71,normal,1,0,22,,0,A* with memory
+72,normal,1,0,22,,0,A* with memory
+73,normal,1,0,22,,0,A* with memory
+74,normal,1,0,22,,0,A* with memory
+75,normal,1,0,22,,0,A* with memory
+76,normal,1,0,22,,0,A* with memory
+77,normal,1,0,22,,0,A* with memory
+78,normal,1,0,22,,0,A* with memory
+79,normal,1,0,22,,0,A* with memory
+80,normal,1,0,22,,0,A* with memory
+81,normal,1,0,22,,0,A* with memory
+82,normal,1,0,22,,0,A* with memory
+83,normal,1,0,22,,0,A* with memory
+84,normal,1,0,22,,0,A* with memory
+85,normal,1,0,22,,0,A* with memory
+86,normal,1,0,22,,0,A* with memory
+87,normal,1,0,22,,0,A* with memory
+88,normal,1,0,22,,0,A* with memory
+89,normal,1,0,22,,0,A* with memory
+90,normal,1,0,22,,0,A* with memory
+91,normal,1,0,22,,0,A* with memory
+92,normal,1,0,22,,0,A* with memory
+93,normal,1,0,22,,0,A* with memory
+94,normal,1,0,22,,0,A* with memory
+95,normal,1,0,22,,0,A* with memory
+96,normal,1,0,22,,0,A* with memory
+97,normal,1,0,22,,0,A* with memory
+98,normal,1,0,22,,0,A* with memory
+99,normal,1,0,22,,0,A* with memory
+0,noise,1,1,23,,0,A* with memory
+1,noise,1,1,26,,0,A* with memory
+2,noise,1,1,28,,0,A* with memory
+3,noise,1,3,27,,0,A* with memory
+4,noise,1,2,24,,0,A* with memory
+5,noise,1,2,31,,0,A* with memory
+6,noise,1,0,26,,0,A* with memory
+7,noise,1,0,22,,0,A* with memory
+8,noise,1,0,25,,0,A* with memory
+9,noise,1,5,32,,0,A* with memory
+10,noise,1,1,28,,0,A* with memory
+11,noise,1,2,28,,0,A* with memory
+12,noise,1,2,33,,0,A* with memory
+13,noise,1,1,24,,0,A* with memory
+14,noise,1,1,27,,0,A* with memory
+15,noise,1,3,29,,0,A* with memory
+16,noise,1,3,31,,0,A* with memory
+17,noise,1,0,24,,0,A* with memory
+18,noise,1,0,28,,0,A* with memory
+19,noise,1,1,25,,0,A* with memory
+20,noise,1,1,24,,0,A* with memory
+21,noise,1,1,25,,0,A* with memory
+22,noise,1,8,38,,0,A* with memory
+23,noise,1,3,32,,0,A* with memory
+24,noise,1,4,34,,0,A* with memory
+25,noise,1,2,26,,0,A* with memory
+26,noise,1,0,23,,0,A* with memory
+27,noise,1,0,28,,0,A* with memory
+28,noise,1,1,25,,0,A* with memory
+29,noise,1,2,31,,0,A* with memory
+30,noise,1,1,32,,0,A* with memory
+31,noise,1,0,26,,0,A* with memory
+32,noise,1,2,32,,0,A* with memory
+33,noise,1,1,25,,0,A* with memory
+34,noise,1,0,26,,0,A* with memory
+35,noise,1,3,30,,0,A* with memory
+36,noise,1,3,49,,0,A* with memory
+37,noise,1,2,27,,0,A* with memory
+38,noise,1,0,23,,0,A* with memory
+39,noise,1,0,26,,0,A* with memory
+40,noise,1,1,28,,0,A* with memory
+41,noise,1,4,30,,0,A* with memory
+42,noise,1,3,35,,0,A* with memory
+43,noise,1,3,29,,0,A* with memory
+44,noise,1,0,27,,0,A* with memory
+45,noise,1,1,28,,0,A* with memory
+46,noise,1,3,37,,0,A* with memory
+47,noise,1,3,28,,0,A* with memory
+48,noise,1,0,25,,0,A* with memory
+49,noise,1,0,38,,0,A* with memory
+50,noise,1,2,29,,0,A* with memory
+51,noise,1,2,26,,0,A* with memory
+52,noise,1,1,26,,0,A* with memory
+53,noise,1,2,36,,0,A* with memory
+54,noise,1,2,25,,0,A* with memory
+55,noise,1,1,32,,0,A* with memory
+56,noise,1,3,30,,0,A* with memory
+57,noise,1,5,38,,0,A* with memory
+58,noise,1,1,31,,0,A* with memory
+59,noise,1,3,25,,0,A* with memory
+60,noise,1,0,26,,0,A* with memory
+61,noise,1,1,25,,0,A* with memory
+62,noise,1,0,22,,0,A* with memory
+63,noise,1,1,28,,0,A* with memory
+64,noise,1,3,27,,0,A* with memory
+65,noise,1,3,33,,0,A* with memory
+66,noise,1,2,30,,0,A* with memory
+67,noise,1,1,25,,0,A* with memory
+68,noise,1,2,24,,0,A* with memory
+69,noise,1,3,33,,0,A* with memory
+70,noise,1,2,31,,0,A* with memory
+71,noise,1,2,27,,0,A* with memory
+72,noise,1,0,23,,0,A* with memory
+73,noise,1,0,26,,0,A* with memory
+74,noise,1,1,25,,0,A* with memory
+75,noise,1,1,24,,0,A* with memory
+76,noise,1,3,41,,0,A* with memory
+77,noise,1,2,28,,0,A* with memory
+78,noise,1,2,27,,0,A* with memory
+79,noise,1,3,37,,0,A* with memory
+80,noise,1,1,25,,0,A* with memory
+81,noise,1,1,29,,0,A* with memory
+82,noise,1,2,26,,0,A* with memory
+83,noise,1,2,28,,0,A* with memory
+84,noise,1,0,23,,0,A* with memory
+85,noise,1,0,40,,0,A* with memory
+86,noise,1,1,27,,0,A* with memory
+87,noise,1,1,23,,0,A* with memory
+88,noise,1,1,31,,0,A* with memory
+89,noise,1,2,26,,0,A* with memory
+90,noise,1,2,27,,0,A* with memory
+91,noise,1,3,38,,0,A* with memory
+92,noise,1,4,26,,0,A* with memory
+93,noise,1,2,25,,0,A* with memory
+94,noise,1,3,38,,0,A* with memory
+95,noise,1,5,34,,0,A* with memory
+96,noise,1,0,29,,0,A* with memory
+97,noise,1,0,24,,0,A* with memory
+98,noise,1,1,27,,0,A* with memory
+99,noise,1,3,27,,0,A* with memory
+0,partial,1,0,24,,0,A* with memory
+1,partial,1,0,26,,0,A* with memory
+2,partial,1,0,24,,0,A* with memory
+3,partial,1,0,22,,0,A* with memory
+4,partial,1,0,24,,0,A* with memory
+5,partial,1,0,28,,0,A* with memory
+6,partial,1,0,24,,0,A* with memory
+7,partial,1,0,24,,0,A* with memory
+8,partial,1,0,24,,0,A* with memory
+9,partial,1,0,24,,0,A* with memory
+10,partial,1,0,26,,0,A* with memory
+11,partial,1,0,30,,0,A* with memory
+12,partial,1,0,42,,0,A* with memory
+13,partial,1,0,24,,0,A* with memory
+14,partial,1,0,24,,0,A* with memory
+15,partial,1,0,22,,0,A* with memory
+16,partial,1,0,22,,0,A* with memory
+17,partial,1,0,26,,0,A* with memory
+18,partial,1,0,22,,0,A* with memory
+19,partial,1,0,26,,0,A* with memory
+20,partial,1,0,26,,0,A* with memory
+21,partial,1,0,22,,0,A* with memory
+22,partial,1,0,30,,0,A* with memory
+23,partial,1,0,24,,0,A* with memory
+24,partial,1,0,26,,0,A* with memory
+25,partial,1,0,26,,0,A* with memory
+26,partial,1,0,32,,0,A* with memory
+27,partial,1,0,24,,0,A* with memory
+28,partial,1,0,24,,0,A* with memory
+29,partial,1,0,28,,0,A* with memory
+30,partial,1,0,24,,0,A* with memory
+31,partial,1,0,22,,0,A* with memory
+32,partial,1,0,32,,0,A* with memory
+33,partial,1,0,24,,0,A* with memory
+34,partial,1,0,28,,0,A* with memory
+35,partial,1,0,30,,0,A* with memory
+36,partial,1,0,30,,0,A* with memory
+37,partial,1,0,22,,0,A* with memory
+38,partial,1,0,26,,0,A* with memory
+39,partial,1,0,22,,0,A* with memory
+40,partial,1,0,26,,0,A* with memory
+41,partial,1,0,26,,0,A* with memory
+42,partial,1,0,26,,0,A* with memory
+43,partial,1,0,24,,0,A* with memory
+44,partial,1,0,24,,0,A* with memory
+45,partial,1,0,34,,0,A* with memory
+46,partial,1,0,44,,0,A* with memory
+47,partial,1,0,40,,0,A* with memory
+48,partial,1,0,34,,0,A* with memory
+49,partial,1,0,26,,0,A* with memory
+50,partial,1,0,34,,0,A* with memory
+51,partial,1,0,24,,0,A* with memory
+52,partial,1,0,24,,0,A* with memory
+53,partial,1,0,30,,0,A* with memory
+54,partial,1,0,24,,0,A* with memory
+55,partial,1,0,32,,0,A* with memory
+56,partial,1,0,24,,0,A* with memory
+57,partial,1,0,26,,0,A* with memory
+58,partial,1,0,28,,0,A* with memory
+59,partial,1,0,22,,0,A* with memory
+60,partial,1,0,22,,0,A* with memory
+61,partial,1,0,34,,0,A* with memory
+62,partial,1,0,28,,0,A* with memory
+63,partial,1,0,28,,0,A* with memory
+64,partial,1,0,28,,0,A* with memory
+65,partial,1,0,34,,0,A* with memory
+66,partial,1,0,22,,0,A* with memory
+67,partial,1,0,22,,0,A* with memory
+68,partial,1,0,24,,0,A* with memory
+69,partial,1,0,22,,0,A* with memory
+70,partial,1,0,24,,0,A* with memory
+71,partial,1,0,26,,0,A* with memory
+72,partial,1,0,22,,0,A* with memory
+73,partial,1,0,24,,0,A* with memory
+74,partial,1,0,34,,0,A* with memory
+75,partial,1,0,24,,0,A* with memory
+76,partial,1,0,32,,0,A* with memory
+77,partial,1,0,28,,0,A* with memory
+78,partial,1,0,32,,0,A* with memory
+79,partial,1,0,26,,0,A* with memory
+80,partial,1,0,22,,0,A* with memory
+81,partial,1,0,22,,0,A* with memory
+82,partial,1,0,22,,0,A* with memory
+83,partial,1,0,24,,0,A* with memory
+84,partial,1,0,26,,0,A* with memory
+85,partial,1,0,22,,0,A* with memory
+86,partial,1,0,22,,0,A* with memory
+87,partial,1,0,26,,0,A* with memory
+88,partial,1,0,32,,0,A* with memory
+89,partial,1,0,24,,0,A* with memory
+90,partial,1,0,28,,0,A* with memory
+91,partial,1,0,32,,0,A* with memory
+92,partial,1,0,22,,0,A* with memory
+93,partial,1,0,24,,0,A* with memory
+94,partial,1,0,28,,0,A* with memory
+95,partial,1,0,26,,0,A* with memory
+96,partial,1,0,22,,0,A* with memory
+97,partial,1,0,24,,0,A* with memory
+98,partial,1,0,22,,0,A* with memory
+99,partial,1,0,22,,0,A* with memory
+0,goal_change,1,0,17,5.0,1,A* with memory
+1,goal_change,1,0,21,9.0,1,A* with memory
+2,goal_change,1,0,15,3.0,1,A* with memory
+3,goal_change,1,0,17,5.0,1,A* with memory
+4,goal_change,1,0,15,3.0,1,A* with memory
+5,goal_change,1,0,19,7.0,1,A* with memory
+6,goal_change,1,0,19,7.0,1,A* with memory
+7,goal_change,1,0,21,9.0,1,A* with memory
+8,goal_change,1,0,21,9.0,1,A* with memory
+9,goal_change,1,0,17,5.0,1,A* with memory
+10,goal_change,1,0,19,7.0,1,A* with memory
+11,goal_change,1,0,19,7.0,1,A* with memory
+12,goal_change,1,0,27,15.0,1,A* with memory
+13,goal_change,1,0,23,11.0,1,A* with memory
+14,goal_change,1,0,19,7.0,1,A* with memory
+15,goal_change,1,0,19,7.0,1,A* with memory
+16,goal_change,1,0,19,7.0,1,A* with memory
+17,goal_change,1,0,19,7.0,1,A* with memory
+18,goal_change,1,0,15,3.0,1,A* with memory
+19,goal_change,1,0,23,11.0,1,A* with memory
+20,goal_change,1,0,23,11.0,1,A* with memory
+21,goal_change,1,0,15,3.0,1,A* with memory
+22,goal_change,1,0,23,11.0,1,A* with memory
+23,goal_change,1,0,17,5.0,1,A* with memory
+24,goal_change,1,0,17,5.0,1,A* with memory
+25,goal_change,1,0,15,3.0,1,A* with memory
+26,goal_change,1,0,19,7.0,1,A* with memory
+27,goal_change,1,0,19,7.0,1,A* with memory
+28,goal_change,1,0,19,7.0,1,A* with memory
+29,goal_change,1,0,17,5.0,1,A* with memory
+30,goal_change,1,0,15,3.0,1,A* with memory
+31,goal_change,1,0,19,7.0,1,A* with memory
+32,goal_change,1,0,21,9.0,1,A* with memory
+33,goal_change,1,0,17,5.0,1,A* with memory
+34,goal_change,1,0,17,5.0,1,A* with memory
+35,goal_change,1,0,23,11.0,1,A* with memory
+36,goal_change,1,0,23,11.0,1,A* with memory
+37,goal_change,1,0,23,11.0,1,A* with memory
+38,goal_change,1,0,21,9.0,1,A* with memory
+39,goal_change,1,0,17,5.0,1,A* with memory
+40,goal_change,1,0,17,5.0,1,A* with memory
+41,goal_change,1,0,17,5.0,1,A* with memory
+42,goal_change,1,0,17,5.0,1,A* with memory
+43,goal_change,1,0,21,9.0,1,A* with memory
+44,goal_change,1,0,19,7.0,1,A* with memory
+45,goal_change,1,0,23,11.0,1,A* with memory
+46,goal_change,1,0,23,11.0,1,A* with memory
+47,goal_change,1,0,21,9.0,1,A* with memory
+48,goal_change,1,0,19,7.0,1,A* with memory
+49,goal_change,1,0,17,5.0,1,A* with memory
+50,goal_change,1,0,21,9.0,1,A* with memory
+51,goal_change,1,0,15,3.0,1,A* with memory
+52,goal_change,1,0,15,3.0,1,A* with memory
+53,goal_change,1,0,21,9.0,1,A* with memory
+54,goal_change,1,0,23,11.0,1,A* with memory
+55,goal_change,1,0,23,11.0,1,A* with memory
+56,goal_change,1,0,17,5.0,1,A* with memory
+57,goal_change,1,0,19,7.0,1,A* with memory
+58,goal_change,1,0,19,7.0,1,A* with memory
+59,goal_change,1,0,19,7.0,1,A* with memory
+60,goal_change,1,0,17,5.0,1,A* with memory
+61,goal_change,1,0,17,5.0,1,A* with memory
+62,goal_change,1,0,21,9.0,1,A* with memory
+63,goal_change,1,0,19,7.0,1,A* with memory
+64,goal_change,1,0,19,7.0,1,A* with memory
+65,goal_change,1,0,23,11.0,1,A* with memory
+66,goal_change,1,0,15,3.0,1,A* with memory
+67,goal_change,1,0,13,1.0,1,A* with memory
+68,goal_change,1,0,19,7.0,1,A* with memory
+69,goal_change,1,0,15,3.0,1,A* with memory
+70,goal_change,1,0,19,7.0,1,A* with memory
+71,goal_change,1,0,17,5.0,1,A* with memory
+72,goal_change,1,0,19,7.0,1,A* with memory
+73,goal_change,1,0,17,5.0,1,A* with memory
+74,goal_change,1,0,19,7.0,1,A* with memory
+75,goal_change,1,0,17,5.0,1,A* with memory
+76,goal_change,1,0,25,13.0,1,A* with memory
+77,goal_change,1,0,21,9.0,1,A* with memory
+78,goal_change,1,0,21,9.0,1,A* with memory
+79,goal_change,1,0,21,9.0,1,A* with memory
+80,goal_change,1,0,17,5.0,1,A* with memory
+81,goal_change,1,0,19,7.0,1,A* with memory
+82,goal_change,1,0,15,3.0,1,A* with memory
+83,goal_change,1,0,17,5.0,1,A* with memory
+84,goal_change,1,0,17,5.0,1,A* with memory
+85,goal_change,1,0,13,1.0,1,A* with memory
+86,goal_change,1,0,21,9.0,1,A* with memory
+87,goal_change,1,0,19,7.0,1,A* with memory
+88,goal_change,1,0,19,7.0,1,A* with memory
+89,goal_change,1,0,21,9.0,1,A* with memory
+90,goal_change,1,0,23,11.0,1,A* with memory
+91,goal_change,1,0,23,11.0,1,A* with memory
+92,goal_change,1,0,21,9.0,1,A* with memory
+93,goal_change,1,0,21,9.0,1,A* with memory
+94,goal_change,1,0,29,17.0,1,A* with memory
+95,goal_change,1,0,21,9.0,1,A* with memory
+96,goal_change,1,0,17,5.0,1,A* with memory
+97,goal_change,1,0,19,7.0,1,A* with memory
+98,goal_change,1,0,19,7.0,1,A* with memory
+99,goal_change,1,0,13,1.0,1,A* with memory
+0,normal,1,0,22,,0,Greedy
+1,normal,0,0,100,,0,Greedy
+2,normal,0,0,100,,0,Greedy
+3,normal,0,0,100,,0,Greedy
+4,normal,0,0,100,,0,Greedy
+5,normal,1,0,22,,0,Greedy
+6,normal,0,0,100,,0,Greedy
+7,normal,0,0,100,,0,Greedy
+8,normal,0,0,100,,0,Greedy
+9,normal,0,0,100,,0,Greedy
+10,normal,0,0,100,,0,Greedy
+11,normal,0,0,100,,0,Greedy
+12,normal,0,0,100,,0,Greedy
+13,normal,0,0,100,,0,Greedy
+14,normal,0,0,100,,0,Greedy
+15,normal,0,0,100,,0,Greedy
+16,normal,0,0,100,,0,Greedy
+17,normal,0,0,100,,0,Greedy
+18,normal,0,0,100,,0,Greedy
+19,normal,0,0,100,,0,Greedy
+20,normal,0,0,100,,0,Greedy
+21,normal,0,0,100,,0,Greedy
+22,normal,0,0,100,,0,Greedy
+23,normal,0,0,100,,0,Greedy
+24,normal,0,0,100,,0,Greedy
+25,normal,1,0,22,,0,Greedy
+26,normal,0,0,100,,0,Greedy
+27,normal,0,0,100,,0,Greedy
+28,normal,0,0,100,,0,Greedy
+29,normal,0,0,100,,0,Greedy
+30,normal,0,0,100,,0,Greedy
+31,normal,0,0,100,,0,Greedy
+32,normal,0,0,100,,0,Greedy
+33,normal,0,0,100,,0,Greedy
+34,normal,0,0,100,,0,Greedy
+35,normal,0,0,100,,0,Greedy
+36,normal,0,0,100,,0,Greedy
+37,normal,0,0,100,,0,Greedy
+38,normal,0,0,100,,0,Greedy
+39,normal,0,0,100,,0,Greedy
+40,normal,0,0,100,,0,Greedy
+41,normal,0,0,100,,0,Greedy
+42,normal,0,0,100,,0,Greedy
+43,normal,0,0,100,,0,Greedy
+44,normal,0,0,100,,0,Greedy
+45,normal,0,0,100,,0,Greedy
+46,normal,0,0,100,,0,Greedy
+47,normal,1,0,22,,0,Greedy
+48,normal,0,0,100,,0,Greedy
+49,normal,0,0,100,,0,Greedy
+50,normal,0,0,100,,0,Greedy
+51,normal,0,0,100,,0,Greedy
+52,normal,0,0,100,,0,Greedy
+53,normal,0,0,100,,0,Greedy
+54,normal,0,0,100,,0,Greedy
+55,normal,0,0,100,,0,Greedy
+56,normal,0,0,100,,0,Greedy
+57,normal,0,0,100,,0,Greedy
+58,normal,0,0,100,,0,Greedy
+59,normal,0,0,100,,0,Greedy
+60,normal,0,0,100,,0,Greedy
+61,normal,0,0,100,,0,Greedy
+62,normal,0,0,100,,0,Greedy
+63,normal,0,0,100,,0,Greedy
+64,normal,0,0,100,,0,Greedy
+65,normal,0,0,100,,0,Greedy
+66,normal,1,0,22,,0,Greedy
+67,normal,0,0,100,,0,Greedy
+68,normal,0,0,100,,0,Greedy
+69,normal,0,0,100,,0,Greedy
+70,normal,0,0,100,,0,Greedy
+71,normal,0,0,100,,0,Greedy
+72,normal,1,0,22,,0,Greedy
+73,normal,0,0,100,,0,Greedy
+74,normal,0,0,100,,0,Greedy
+75,normal,1,0,22,,0,Greedy
+76,normal,0,0,100,,0,Greedy
+77,normal,0,0,100,,0,Greedy
+78,normal,0,0,100,,0,Greedy
+79,normal,0,0,100,,0,Greedy
+80,normal,1,0,22,,0,Greedy
+81,normal,0,0,100,,0,Greedy
+82,normal,1,0,22,,0,Greedy
+83,normal,0,0,100,,0,Greedy
+84,normal,1,0,22,,0,Greedy
+85,normal,1,0,22,,0,Greedy
+86,normal,0,0,100,,0,Greedy
+87,normal,0,0,100,,0,Greedy
+88,normal,0,0,100,,0,Greedy
+89,normal,0,0,100,,0,Greedy
+90,normal,1,0,22,,0,Greedy
+91,normal,0,0,100,,0,Greedy
+92,normal,1,0,22,,0,Greedy
+93,normal,0,0,100,,0,Greedy
+94,normal,1,0,22,,0,Greedy
+95,normal,0,0,100,,0,Greedy
+96,normal,0,0,100,,0,Greedy
+97,normal,0,0,100,,0,Greedy
+98,normal,0,0,100,,0,Greedy
+99,normal,0,0,100,,0,Greedy
+0,noise,1,2,28,,0,Greedy
+1,noise,1,2,28,,0,Greedy
+2,noise,1,7,65,,0,Greedy
+3,noise,1,2,39,,0,Greedy
+4,noise,1,0,30,,0,Greedy
+5,noise,1,2,26,,0,Greedy
+6,noise,1,8,44,,0,Greedy
+7,noise,1,6,50,,0,Greedy
+8,noise,0,18,100,,0,Greedy
+9,noise,0,16,100,,0,Greedy
+10,noise,1,3,25,,0,Greedy
+11,noise,0,19,100,,0,Greedy
+12,noise,0,12,100,,0,Greedy
+13,noise,1,2,40,,0,Greedy
+14,noise,1,4,50,,0,Greedy
+15,noise,1,6,35,,0,Greedy
+16,noise,0,10,100,,0,Greedy
+17,noise,0,21,100,,0,Greedy
+18,noise,0,18,100,,0,Greedy
+19,noise,0,16,100,,0,Greedy
+20,noise,0,15,100,,0,Greedy
+21,noise,0,14,100,,0,Greedy
+22,noise,0,26,100,,0,Greedy
+23,noise,0,15,100,,0,Greedy
+24,noise,0,18,100,,0,Greedy
+25,noise,1,0,22,,0,Greedy
+26,noise,0,11,100,,0,Greedy
+27,noise,0,18,100,,0,Greedy
+28,noise,1,7,53,,0,Greedy
+29,noise,0,19,100,,0,Greedy
+30,noise,1,8,46,,0,Greedy
+31,noise,0,29,100,,0,Greedy
+32,noise,0,16,100,,0,Greedy
+33,noise,1,1,29,,0,Greedy
+34,noise,0,9,100,,0,Greedy
+35,noise,0,19,100,,0,Greedy
+36,noise,0,9,100,,0,Greedy
+37,noise,0,15,100,,0,Greedy
+38,noise,1,13,97,,0,Greedy
+39,noise,0,10,100,,0,Greedy
+40,noise,1,7,58,,0,Greedy
+41,noise,1,4,72,,0,Greedy
+42,noise,0,22,100,,0,Greedy
+43,noise,0,10,100,,0,Greedy
+44,noise,0,26,100,,0,Greedy
+45,noise,1,2,28,,0,Greedy
+46,noise,0,18,100,,0,Greedy
+47,noise,1,0,22,,0,Greedy
+48,noise,1,0,26,,0,Greedy
+49,noise,1,5,53,,0,Greedy
+50,noise,1,10,92,,0,Greedy
+51,noise,0,19,100,,0,Greedy
+52,noise,0,22,100,,0,Greedy
+53,noise,0,14,100,,0,Greedy
+54,noise,0,17,100,,0,Greedy
+55,noise,1,1,25,,0,Greedy
+56,noise,1,2,28,,0,Greedy
+57,noise,0,12,100,,0,Greedy
+58,noise,1,4,38,,0,Greedy
+59,noise,0,13,100,,0,Greedy
+60,noise,1,10,58,,0,Greedy
+61,noise,1,3,39,,0,Greedy
+62,noise,0,20,100,,0,Greedy
+63,noise,1,8,53,,0,Greedy
+64,noise,1,2,26,,0,Greedy
+65,noise,1,5,59,,0,Greedy
+66,noise,1,2,24,,0,Greedy
+67,noise,0,21,100,,0,Greedy
+68,noise,0,15,100,,0,Greedy
+69,noise,1,5,57,,0,Greedy
+70,noise,1,7,53,,0,Greedy
+71,noise,1,4,40,,0,Greedy
+72,noise,1,1,25,,0,Greedy
+73,noise,1,2,30,,0,Greedy
+74,noise,1,9,58,,0,Greedy
+75,noise,1,3,27,,0,Greedy
+76,noise,0,18,100,,0,Greedy
+77,noise,0,8,100,,0,Greedy
+78,noise,1,19,85,,0,Greedy
+79,noise,0,14,100,,0,Greedy
+80,noise,1,3,26,,0,Greedy
+81,noise,0,12,100,,0,Greedy
+82,noise,1,0,24,,0,Greedy
+83,noise,1,6,41,,0,Greedy
+84,noise,1,0,22,,0,Greedy
+85,noise,1,0,22,,0,Greedy
+86,noise,0,13,100,,0,Greedy
+87,noise,0,9,100,,0,Greedy
+88,noise,1,1,23,,0,Greedy
+89,noise,0,20,100,,0,Greedy
+90,noise,1,0,22,,0,Greedy
+91,noise,0,15,100,,0,Greedy
+92,noise,1,1,23,,0,Greedy
+93,noise,0,9,100,,0,Greedy
+94,noise,1,1,27,,0,Greedy
+95,noise,1,2,42,,0,Greedy
+96,noise,1,0,30,,0,Greedy
+97,noise,1,6,52,,0,Greedy
+98,noise,1,6,46,,0,Greedy
+99,noise,1,4,70,,0,Greedy
+0,partial,1,0,22,,0,Greedy
+1,partial,0,0,100,,0,Greedy
+2,partial,0,0,100,,0,Greedy
+3,partial,0,0,100,,0,Greedy
+4,partial,0,0,100,,0,Greedy
+5,partial,1,0,22,,0,Greedy
+6,partial,0,0,100,,0,Greedy
+7,partial,0,0,100,,0,Greedy
+8,partial,0,0,100,,0,Greedy
+9,partial,0,0,100,,0,Greedy
+10,partial,0,0,100,,0,Greedy
+11,partial,0,0,100,,0,Greedy
+12,partial,0,0,100,,0,Greedy
+13,partial,0,0,100,,0,Greedy
+14,partial,0,0,100,,0,Greedy
+15,partial,0,0,100,,0,Greedy
+16,partial,0,0,100,,0,Greedy
+17,partial,0,0,100,,0,Greedy
+18,partial,0,0,100,,0,Greedy
+19,partial,0,0,100,,0,Greedy
+20,partial,0,0,100,,0,Greedy
+21,partial,0,0,100,,0,Greedy
+22,partial,0,0,100,,0,Greedy
+23,partial,0,0,100,,0,Greedy
+24,partial,0,0,100,,0,Greedy
+25,partial,1,0,22,,0,Greedy
+26,partial,0,0,100,,0,Greedy
+27,partial,0,0,100,,0,Greedy
+28,partial,0,0,100,,0,Greedy
+29,partial,0,0,100,,0,Greedy
+30,partial,0,0,100,,0,Greedy
+31,partial,0,0,100,,0,Greedy
+32,partial,0,0,100,,0,Greedy
+33,partial,0,0,100,,0,Greedy
+34,partial,0,0,100,,0,Greedy
+35,partial,0,0,100,,0,Greedy
+36,partial,0,0,100,,0,Greedy
+37,partial,0,0,100,,0,Greedy
+38,partial,0,0,100,,0,Greedy
+39,partial,0,0,100,,0,Greedy
+40,partial,0,0,100,,0,Greedy
+41,partial,0,0,100,,0,Greedy
+42,partial,0,0,100,,0,Greedy
+43,partial,0,0,100,,0,Greedy
+44,partial,0,0,100,,0,Greedy
+45,partial,0,0,100,,0,Greedy
+46,partial,0,0,100,,0,Greedy
+47,partial,1,0,22,,0,Greedy
+48,partial,0,0,100,,0,Greedy
+49,partial,0,0,100,,0,Greedy
+50,partial,0,0,100,,0,Greedy
+51,partial,0,0,100,,0,Greedy
+52,partial,0,0,100,,0,Greedy
+53,partial,0,0,100,,0,Greedy
+54,partial,0,0,100,,0,Greedy
+55,partial,0,0,100,,0,Greedy
+56,partial,0,0,100,,0,Greedy
+57,partial,0,0,100,,0,Greedy
+58,partial,0,0,100,,0,Greedy
+59,partial,0,0,100,,0,Greedy
+60,partial,0,0,100,,0,Greedy
+61,partial,0,0,100,,0,Greedy
+62,partial,0,0,100,,0,Greedy
+63,partial,0,0,100,,0,Greedy
+64,partial,0,0,100,,0,Greedy
+65,partial,0,0,100,,0,Greedy
+66,partial,1,0,22,,0,Greedy
+67,partial,0,0,100,,0,Greedy
+68,partial,0,0,100,,0,Greedy
+69,partial,0,0,100,,0,Greedy
+70,partial,0,0,100,,0,Greedy
+71,partial,0,0,100,,0,Greedy
+72,partial,1,0,22,,0,Greedy
+73,partial,0,0,100,,0,Greedy
+74,partial,0,0,100,,0,Greedy
+75,partial,1,0,22,,0,Greedy
+76,partial,0,0,100,,0,Greedy
+77,partial,0,0,100,,0,Greedy
+78,partial,0,0,100,,0,Greedy
+79,partial,0,0,100,,0,Greedy
+80,partial,1,0,22,,0,Greedy
+81,partial,0,0,100,,0,Greedy
+82,partial,1,0,22,,0,Greedy
+83,partial,0,0,100,,0,Greedy
+84,partial,1,0,22,,0,Greedy
+85,partial,1,0,22,,0,Greedy
+86,partial,0,0,100,,0,Greedy
+87,partial,0,0,100,,0,Greedy
+88,partial,0,0,100,,0,Greedy
+89,partial,0,0,100,,0,Greedy
+90,partial,1,0,22,,0,Greedy
+91,partial,0,0,100,,0,Greedy
+92,partial,1,0,22,,0,Greedy
+93,partial,0,0,100,,0,Greedy
+94,partial,1,0,22,,0,Greedy
+95,partial,0,0,100,,0,Greedy
+96,partial,0,0,100,,0,Greedy
+97,partial,0,0,100,,0,Greedy
+98,partial,0,0,100,,0,Greedy
+99,partial,0,0,100,,0,Greedy
+0,goal_change,0,0,100,,1,Greedy
+1,goal_change,0,0,100,,1,Greedy
+2,goal_change,1,0,27,15.0,1,Greedy
+3,goal_change,0,0,100,,1,Greedy
+4,goal_change,0,0,100,,1,Greedy
+5,goal_change,0,0,100,,1,Greedy
+6,goal_change,0,0,100,,1,Greedy
+7,goal_change,0,0,100,,1,Greedy
+8,goal_change,0,0,100,,1,Greedy
+9,goal_change,0,0,100,,1,Greedy
+10,goal_change,0,0,100,,1,Greedy
+11,goal_change,0,0,100,,1,Greedy
+12,goal_change,0,0,100,,1,Greedy
+13,goal_change,0,0,100,,1,Greedy
+14,goal_change,0,0,100,,1,Greedy
+15,goal_change,0,0,100,,1,Greedy
+16,goal_change,0,0,100,,1,Greedy
+17,goal_change,0,0,100,,1,Greedy
+18,goal_change,0,0,100,,1,Greedy
+19,goal_change,1,0,31,19.0,1,Greedy
+20,goal_change,0,0,100,,1,Greedy
+21,goal_change,1,0,33,21.0,1,Greedy
+22,goal_change,0,0,100,,1,Greedy
+23,goal_change,1,0,29,17.0,1,Greedy
+24,goal_change,0,0,100,,1,Greedy
+25,goal_change,0,0,100,,1,Greedy
+26,goal_change,1,0,33,21.0,1,Greedy
+27,goal_change,0,0,100,,1,Greedy
+28,goal_change,0,0,100,,1,Greedy
+29,goal_change,0,0,100,,1,Greedy
+30,goal_change,0,0,100,,1,Greedy
+31,goal_change,0,0,100,,1,Greedy
+32,goal_change,1,0,31,19.0,1,Greedy
+33,goal_change,1,0,29,17.0,1,Greedy
+34,goal_change,1,0,33,21.0,1,Greedy
+35,goal_change,0,0,100,,1,Greedy
+36,goal_change,0,0,100,,1,Greedy
+37,goal_change,0,0,100,,1,Greedy
+38,goal_change,0,0,100,,1,Greedy
+39,goal_change,0,0,100,,1,Greedy
+40,goal_change,0,0,100,,1,Greedy
+41,goal_change,0,0,100,,1,Greedy
+42,goal_change,0,0,100,,1,Greedy
+43,goal_change,0,0,100,,1,Greedy
+44,goal_change,0,0,100,,1,Greedy
+45,goal_change,1,0,31,19.0,1,Greedy
+46,goal_change,0,0,100,,1,Greedy
+47,goal_change,0,0,100,,1,Greedy
+48,goal_change,1,0,31,19.0,1,Greedy
+49,goal_change,0,0,100,,1,Greedy
+50,goal_change,0,0,100,,1,Greedy
+51,goal_change,1,0,25,13.0,1,Greedy
+52,goal_change,0,0,100,,1,Greedy
+53,goal_change,0,0,100,,1,Greedy
+54,goal_change,0,0,100,,1,Greedy
+55,goal_change,0,0,100,,1,Greedy
+56,goal_change,0,0,100,,1,Greedy
+57,goal_change,0,0,100,,1,Greedy
+58,goal_change,0,0,100,,1,Greedy
+59,goal_change,0,0,100,,1,Greedy
+60,goal_change,1,0,25,13.0,1,Greedy
+61,goal_change,0,0,100,,1,Greedy
+62,goal_change,1,0,33,21.0,1,Greedy
+63,goal_change,0,0,100,,1,Greedy
+64,goal_change,0,0,100,,1,Greedy
+65,goal_change,0,0,100,,1,Greedy
+66,goal_change,1,0,27,15.0,1,Greedy
+67,goal_change,0,0,100,,1,Greedy
+68,goal_change,0,0,100,,1,Greedy
+69,goal_change,0,0,100,,1,Greedy
+70,goal_change,0,0,100,,1,Greedy
+71,goal_change,0,0,100,,1,Greedy
+72,goal_change,0,0,100,,1,Greedy
+73,goal_change,0,0,100,,1,Greedy
+74,goal_change,0,0,100,,1,Greedy
+75,goal_change,0,0,100,,1,Greedy
+76,goal_change,0,0,100,,1,Greedy
+77,goal_change,0,0,100,,1,Greedy
+78,goal_change,1,0,29,17.0,1,Greedy
+79,goal_change,0,0,100,,1,Greedy
+80,goal_change,1,0,33,21.0,1,Greedy
+81,goal_change,0,0,100,,1,Greedy
+82,goal_change,0,0,100,,1,Greedy
+83,goal_change,1,0,25,13.0,1,Greedy
+84,goal_change,1,0,31,19.0,1,Greedy
+85,goal_change,0,0,100,,1,Greedy
+86,goal_change,0,0,100,,1,Greedy
+87,goal_change,0,0,100,,1,Greedy
+88,goal_change,0,0,100,,1,Greedy
+89,goal_change,0,0,100,,1,Greedy
+90,goal_change,0,0,100,,1,Greedy
+91,goal_change,0,0,100,,1,Greedy
+92,goal_change,0,0,100,,1,Greedy
+93,goal_change,0,0,100,,1,Greedy
+94,goal_change,0,0,100,,1,Greedy
+95,goal_change,0,0,100,,1,Greedy
+96,goal_change,0,0,100,,1,Greedy
+97,goal_change,0,0,100,,1,Greedy
+98,goal_change,0,0,100,,1,Greedy
+99,goal_change,1,0,33,21.0,1,Greedy

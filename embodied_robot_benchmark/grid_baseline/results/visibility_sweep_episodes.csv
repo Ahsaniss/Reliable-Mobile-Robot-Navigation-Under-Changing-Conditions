@@ -1,0 +1,801 @@
+seed,scenario,success,collisions,steps,recovery_steps,goal_changed,agent,visibility_radius
+0,partial,0,0,100,,0,A* replanning,1
+1,partial,0,0,100,,0,A* replanning,1
+2,partial,0,0,100,,0,A* replanning,1
+3,partial,0,0,100,,0,A* replanning,1
+4,partial,0,0,100,,0,A* replanning,1
+5,partial,0,0,100,,0,A* replanning,1
+6,partial,0,0,100,,0,A* replanning,1
+7,partial,0,0,100,,0,A* replanning,1
+8,partial,0,0,100,,0,A* replanning,1
+9,partial,0,0,100,,0,A* replanning,1
+10,partial,0,0,100,,0,A* replanning,1
+11,partial,0,0,100,,0,A* replanning,1
+12,partial,0,0,100,,0,A* replanning,1
+13,partial,0,0,100,,0,A* replanning,1
+14,partial,0,0,100,,0,A* replanning,1
+15,partial,0,0,100,,0,A* replanning,1
+16,partial,0,0,100,,0,A* replanning,1
+17,partial,0,0,100,,0,A* replanning,1
+18,partial,1,0,22,,0,A* replanning,1
+19,partial,0,0,100,,0,A* replanning,1
+20,partial,0,0,100,,0,A* replanning,1
+21,partial,0,0,100,,0,A* replanning,1
+22,partial,0,0,100,,0,A* replanning,1
+23,partial,0,0,100,,0,A* replanning,1
+24,partial,0,0,100,,0,A* replanning,1
+25,partial,0,0,100,,0,A* replanning,1
+26,partial,0,0,100,,0,A* replanning,1
+27,partial,0,0,100,,0,A* replanning,1
+28,partial,0,0,100,,0,A* replanning,1
+29,partial,0,0,100,,0,A* replanning,1
+30,partial,0,0,100,,0,A* replanning,1
+31,partial,1,0,22,,0,A* replanning,1
+32,partial,0,0,100,,0,A* replanning,1
+33,partial,0,0,100,,0,A* replanning,1
+34,partial,0,0,100,,0,A* replanning,1
+35,partial,0,0,100,,0,A* replanning,1
+36,partial,0,0,100,,0,A* replanning,1
+37,partial,0,0,100,,0,A* replanning,1
+38,partial,0,0,100,,0,A* replanning,1
+39,partial,1,0,22,,0,A* replanning,1
+40,partial,0,0,100,,0,A* replanning,1
+41,partial,0,0,100,,0,A* replanning,1
+42,partial,0,0,100,,0,A* replanning,1
+43,partial,0,0,100,,0,A* replanning,1
+44,partial,0,0,100,,0,A* replanning,1
+45,partial,0,0,100,,0,A* replanning,1
+46,partial,0,0,100,,0,A* replanning,1
+47,partial,0,0,100,,0,A* replanning,1
+48,partial,0,0,100,,0,A* replanning,1
+49,partial,0,0,100,,0,A* replanning,1
+50,partial,0,0,100,,0,A* replanning,1
+51,partial,0,0,100,,0,A* replanning,1
+52,partial,0,0,100,,0,A* replanning,1
+53,partial,0,0,100,,0,A* replanning,1
+54,partial,0,0,100,,0,A* replanning,1
+55,partial,0,0,100,,0,A* replanning,1
+56,partial,0,0,100,,0,A* replanning,1
+57,partial,0,0,100,,0,A* replanning,1
+58,partial,0,0,100,,0,A* replanning,1
+59,partial,0,0,100,,0,A* replanning,1
+60,partial,1,0,24,,0,A* replanning,1
+61,partial,0,0,100,,0,A* replanning,1
+62,partial,0,0,100,,0,A* replanning,1
+63,partial,0,0,100,,0,A* replanning,1
+64,partial,0,0,100,,0,A* replanning,1
+65,partial,0,0,100,,0,A* replanning,1
+66,partial,0,0,100,,0,A* replanning,1
+67,partial,1,0,22,,0,A* replanning,1
+68,partial,0,0,100,,0,A* replanning,1
+69,partial,0,0,100,,0,A* replanning,1
+70,partial,0,0,100,,0,A* replanning,1
+71,partial,0,0,100,,0,A* replanning,1
+72,partial,0,0,100,,0,A* replanning,1
+73,partial,0,0,100,,0,A* replanning,1
+74,partial,0,0,100,,0,A* replanning,1
+75,partial,0,0,100,,0,A* replanning,1
+76,partial,0,0,100,,0,A* replanning,1
+77,partial,0,0,100,,0,A* replanning,1
+78,partial,0,0,100,,0,A* replanning,1
+79,partial,0,0,100,,0,A* replanning,1
+80,partial,1,0,22,,0,A* replanning,1
+81,partial,0,0,100,,0,A* replanning,1
+82,partial,0,0,100,,0,A* replanning,1
+83,partial,0,0,100,,0,A* replanning,1
+84,partial,0,0,100,,0,A* replanning,1
+85,partial,1,0,22,,0,A* replanning,1
+86,partial,0,0,100,,0,A* replanning,1
+87,partial,0,0,100,,0,A* replanning,1
+88,partial,0,0,100,,0,A* replanning,1
+89,partial,0,0,100,,0,A* replanning,1
+90,partial,0,0,100,,0,A* replanning,1
+91,partial,0,0,100,,0,A* replanning,1
+92,partial,0,0,100,,0,A* replanning,1
+93,partial,0,0,100,,0,A* replanning,1
+94,partial,0,0,100,,0,A* replanning,1
+95,partial,0,0,100,,0,A* replanning,1
+96,partial,0,0,100,,0,A* replanning,1
+97,partial,0,0,100,,0,A* replanning,1
+98,partial,0,0,100,,0,A* replanning,1
+99,partial,1,0,22,,0,A* replanning,1
+0,partial,1,0,28,,0,A* with memory,1
+1,partial,1,0,26,,0,A* with memory,1
+2,partial,1,0,24,,0,A* with memory,1
+3,partial,1,0,24,,0,A* with memory,1
+4,partial,1,0,24,,0,A* with memory,1
+5,partial,1,0,30,,0,A* with memory,1
+6,partial,1,0,24,,0,A* with memory,1
+7,partial,1,0,28,,0,A* with memory,1
+8,partial,1,0,26,,0,A* with memory,1
+9,partial,1,0,24,,0,A* with memory,1
+10,partial,1,0,28,,0,A* with memory,1
+11,partial,1,0,36,,0,A* with memory,1
+12,partial,1,0,50,,0,A* with memory,1
+13,partial,1,0,24,,0,A* with memory,1
+14,partial,1,0,24,,0,A* with memory,1
+15,partial,1,0,30,,0,A* with memory,1
+16,partial,1,0,24,,0,A* with memory,1
+17,partial,1,0,28,,0,A* with memory,1
+18,partial,1,0,22,,0,A* with memory,1
+19,partial,1,0,50,,0,A* with memory,1
+20,partial,1,0,30,,0,A* with memory,1
+21,partial,1,0,26,,0,A* with memory,1
+22,partial,1,0,34,,0,A* with memory,1
+23,partial,1,0,24,,0,A* with memory,1
+24,partial,1,0,28,,0,A* with memory,1
+25,partial,1,0,26,,0,A* with memory,1
+26,partial,1,0,38,,0,A* with memory,1
+27,partial,1,0,26,,0,A* with memory,1
+28,partial,1,0,26,,0,A* with memory,1
+29,partial,1,0,30,,0,A* with memory,1
+30,partial,1,0,24,,0,A* with memory,1
+31,partial,1,0,22,,0,A* with memory,1
+32,partial,1,0,32,,0,A* with memory,1
+33,partial,1,0,24,,0,A* with memory,1
+34,partial,1,0,28,,0,A* with memory,1
+35,partial,1,0,34,,0,A* with memory,1
+36,partial,1,0,30,,0,A* with memory,1
+37,partial,1,0,26,,0,A* with memory,1
+38,partial,1,0,30,,0,A* with memory,1
+39,partial,1,0,22,,0,A* with memory,1
+40,partial,1,0,28,,0,A* with memory,1
+41,partial,1,0,28,,0,A* with memory,1
+42,partial,1,0,32,,0,A* with memory,1
+43,partial,1,0,26,,0,A* with memory,1
+44,partial,1,0,26,,0,A* with memory,1
+45,partial,1,0,38,,0,A* with memory,1
+46,partial,1,0,42,,0,A* with memory,1
+47,partial,1,0,44,,0,A* with memory,1
+48,partial,1,0,38,,0,A* with memory,1
+49,partial,1,0,28,,0,A* with memory,1
+50,partial,1,0,38,,0,A* with memory,1
+51,partial,1,0,28,,0,A* with memory,1
+52,partial,1,0,24,,0,A* with memory,1
+53,partial,1,0,32,,0,A* with memory,1
+54,partial,1,0,28,,0,A* with memory,1
+55,partial,1,0,32,,0,A* with memory,1
+56,partial,1,0,24,,0,A* with memory,1
+57,partial,1,0,40,,0,A* with memory,1
+58,partial,1,0,30,,0,A* with memory,1
+59,partial,1,0,26,,0,A* with memory,1
+60,partial,1,0,24,,0,A* with memory,1
+61,partial,1,0,38,,0,A* with memory,1
+62,partial,1,0,30,,0,A* with memory,1
+63,partial,1,0,30,,0,A* with memory,1
+64,partial,1,0,30,,0,A* with memory,1
+65,partial,1,0,36,,0,A* with memory,1
+66,partial,1,0,24,,0,A* with memory,1
+67,partial,1,0,22,,0,A* with memory,1
+68,partial,1,0,26,,0,A* with memory,1
+69,partial,1,0,26,,0,A* with memory,1
+70,partial,1,0,28,,0,A* with memory,1
+71,partial,1,0,26,,0,A* with memory,1
+72,partial,1,0,24,,0,A* with memory,1
+73,partial,1,0,24,,0,A* with memory,1
+74,partial,1,0,36,,0,A* with memory,1
+75,partial,1,0,28,,0,A* with memory,1
+76,partial,1,0,40,,0,A* with memory,1
+77,partial,1,0,30,,0,A* with memory,1
+78,partial,1,0,34,,0,A* with memory,1
+79,partial,1,0,28,,0,A* with memory,1
+80,partial,1,0,22,,0,A* with memory,1
+81,partial,1,0,24,,0,A* with memory,1
+82,partial,1,0,24,,0,A* with memory,1
+83,partial,1,0,24,,0,A* with memory,1
+84,partial,1,0,30,,0,A* with memory,1
+85,partial,1,0,22,,0,A* with memory,1
+86,partial,1,0,26,,0,A* with memory,1
+87,partial,1,0,28,,0,A* with memory,1
+88,partial,1,0,36,,0,A* with memory,1
+89,partial,1,0,26,,0,A* with memory,1
+90,partial,1,0,30,,0,A* with memory,1
+91,partial,1,0,34,,0,A* with memory,1
+92,partial,1,0,32,,0,A* with memory,1
+93,partial,1,0,24,,0,A* with memory,1
+94,partial,1,0,30,,0,A* with memory,1
+95,partial,1,0,26,,0,A* with memory,1
+96,partial,1,0,28,,0,A* with memory,1
+97,partial,1,0,24,,0,A* with memory,1
+98,partial,1,0,28,,0,A* with memory,1
+99,partial,1,0,22,,0,A* with memory,1
+0,partial,1,0,24,,0,A* replanning,2
+1,partial,1,0,26,,0,A* replanning,2
+2,partial,1,0,24,,0,A* replanning,2
+3,partial,1,0,22,,0,A* replanning,2
+4,partial,1,0,24,,0,A* replanning,2
+5,partial,0,0,100,,0,A* replanning,2
+6,partial,1,0,24,,0,A* replanning,2
+7,partial,1,0,24,,0,A* replanning,2
+8,partial,0,0,100,,0,A* replanning,2
+9,partial,1,0,24,,0,A* replanning,2
+10,partial,0,0,100,,0,A* replanning,2
+11,partial,0,0,100,,0,A* replanning,2
+12,partial,0,0,100,,0,A* replanning,2
+13,partial,1,0,24,,0,A* replanning,2
+14,partial,1,0,24,,0,A* replanning,2
+15,partial,1,0,22,,0,A* replanning,2
+16,partial,1,0,22,,0,A* replanning,2
+17,partial,0,0,100,,0,A* replanning,2
+18,partial,1,0,22,,0,A* replanning,2
+19,partial,0,0,100,,0,A* replanning,2
+20,partial,0,0,100,,0,A* replanning,2
+21,partial,1,0,22,,0,A* replanning,2
+22,partial,0,0,100,,0,A* replanning,2
+23,partial,1,0,24,,0,A* replanning,2
+24,partial,1,0,26,,0,A* replanning,2
+25,partial,1,0,26,,0,A* replanning,2
+26,partial,0,0,100,,0,A* replanning,2
+27,partial,1,0,24,,0,A* replanning,2
+28,partial,1,0,24,,0,A* replanning,2
+29,partial,0,0,100,,0,A* replanning,2
+30,partial,1,0,24,,0,A* replanning,2
+31,partial,1,0,22,,0,A* replanning,2
+32,partial,0,0,100,,0,A* replanning,2
+33,partial,1,0,24,,0,A* replanning,2
+34,partial,0,0,100,,0,A* replanning,2
+35,partial,0,0,100,,0,A* replanning,2
+36,partial,0,0,100,,0,A* replanning,2
+37,partial,1,0,22,,0,A* replanning,2
+38,partial,0,0,100,,0,A* replanning,2
+39,partial,1,0,22,,0,A* replanning,2
+40,partial,0,0,100,,0,A* replanning,2
+41,partial,0,0,100,,0,A* replanning,2
+42,partial,0,0,100,,0,A* replanning,2
+43,partial,0,0,100,,0,A* replanning,2
+44,partial,1,0,24,,0,A* replanning,2
+45,partial,0,0,100,,0,A* replanning,2
+46,partial,0,0,100,,0,A* replanning,2
+47,partial,0,0,100,,0,A* replanning,2
+48,partial,0,0,100,,0,A* replanning,2
+49,partial,1,0,26,,0,A* replanning,2
+50,partial,0,0,100,,0,A* replanning,2
+51,partial,1,0,24,,0,A* replanning,2
+52,partial,1,0,24,,0,A* replanning,2
+53,partial,0,0,100,,0,A* replanning,2
+54,partial,0,0,100,,0,A* replanning,2
+55,partial,0,0,100,,0,A* replanning,2
+56,partial,1,0,24,,0,A* replanning,2
+57,partial,0,0,100,,0,A* replanning,2
+58,partial,0,0,100,,0,A* replanning,2
+59,partial,1,0,22,,0,A* replanning,2
+60,partial,1,0,22,,0,A* replanning,2
+61,partial,0,0,100,,0,A* replanning,2
+62,partial,0,0,100,,0,A* replanning,2
+63,partial,0,0,100,,0,A* replanning,2
+64,partial,0,0,100,,0,A* replanning,2
+65,partial,0,0,100,,0,A* replanning,2
+66,partial,1,0,22,,0,A* replanning,2
+67,partial,1,0,22,,0,A* replanning,2
+68,partial,1,0,24,,0,A* replanning,2
+69,partial,1,0,22,,0,A* replanning,2
+70,partial,0,0,100,,0,A* replanning,2
+71,partial,1,0,26,,0,A* replanning,2
+72,partial,1,0,22,,0,A* replanning,2
+73,partial,1,0,24,,0,A* replanning,2
+74,partial,0,0,100,,0,A* replanning,2
+75,partial,1,0,24,,0,A* replanning,2
+76,partial,0,0,100,,0,A* replanning,2
+77,partial,0,0,100,,0,A* replanning,2
+78,partial,0,0,100,,0,A* replanning,2
+79,partial,1,0,26,,0,A* replanning,2
+80,partial,1,0,22,,0,A* replanning,2
+81,partial,1,0,22,,0,A* replanning,2
+82,partial,1,0,22,,0,A* replanning,2
+83,partial,1,0,24,,0,A* replanning,2
+84,partial,0,0,100,,0,A* replanning,2
+85,partial,1,0,22,,0,A* replanning,2
+86,partial,1,0,22,,0,A* replanning,2
+87,partial,0,0,100,,0,A* replanning,2
+88,partial,0,0,100,,0,A* replanning,2
+89,partial,1,0,24,,0,A* replanning,2
+90,partial,0,0,100,,0,A* replanning,2
+91,partial,0,0,100,,0,A* replanning,2
+92,partial,1,0,22,,0,A* replanning,2
+93,partial,1,0,24,,0,A* replanning,2
+94,partial,0,0,100,,0,A* replanning,2
+95,partial,0,0,100,,0,A* replanning,2
+96,partial,1,0,22,,0,A* replanning,2
+97,partial,1,0,24,,0,A* replanning,2
+98,partial,1,0,22,,0,A* replanning,2
+99,partial,1,0,22,,0,A* replanning,2
+0,partial,1,0,24,,0,A* with memory,2
+1,partial,1,0,26,,0,A* with memory,2
+2,partial,1,0,24,,0,A* with memory,2
+3,partial,1,0,22,,0,A* with memory,2
+4,partial,1,0,24,,0,A* with memory,2
+5,partial,1,0,28,,0,A* with memory,2
+6,partial,1,0,24,,0,A* with memory,2
+7,partial,1,0,24,,0,A* with memory,2
+8,partial,1,0,24,,0,A* with memory,2
+9,partial,1,0,24,,0,A* with memory,2
+10,partial,1,0,26,,0,A* with memory,2
+11,partial,1,0,30,,0,A* with memory,2
+12,partial,1,0,42,,0,A* with memory,2
+13,partial,1,0,24,,0,A* with memory,2
+14,partial,1,0,24,,0,A* with memory,2
+15,partial,1,0,22,,0,A* with memory,2
+16,partial,1,0,22,,0,A* with memory,2
+17,partial,1,0,26,,0,A* with memory,2
+18,partial,1,0,22,,0,A* with memory,2
+19,partial,1,0,26,,0,A* with memory,2
+20,partial,1,0,26,,0,A* with memory,2
+21,partial,1,0,22,,0,A* with memory,2
+22,partial,1,0,30,,0,A* with memory,2
+23,partial,1,0,24,,0,A* with memory,2
+24,partial,1,0,26,,0,A* with memory,2
+25,partial,1,0,26,,0,A* with memory,2
+26,partial,1,0,32,,0,A* with memory,2
+27,partial,1,0,24,,0,A* with memory,2
+28,partial,1,0,24,,0,A* with memory,2
+29,partial,1,0,28,,0,A* with memory,2
+30,partial,1,0,24,,0,A* with memory,2
+31,partial,1,0,22,,0,A* with memory,2
+32,partial,1,0,32,,0,A* with memory,2
+33,partial,1,0,24,,0,A* with memory,2
+34,partial,1,0,28,,0,A* with memory,2
+35,partial,1,0,30,,0,A* with memory,2
+36,partial,1,0,30,,0,A* with memory,2
+37,partial,1,0,22,,0,A* with memory,2
+38,partial,1,0,26,,0,A* with memory,2
+39,partial,1,0,22,,0,A* with memory,2
+40,partial,1,0,26,,0,A* with memory,2
+41,partial,1,0,26,,0,A* with memory,2
+42,partial,1,0,26,,0,A* with memory,2
+43,partial,1,0,24,,0,A* with memory,2
+44,partial,1,0,24,,0,A* with memory,2
+45,partial,1,0,34,,0,A* with memory,2
+46,partial,1,0,44,,0,A* with memory,2
+47,partial,1,0,40,,0,A* with memory,2
+48,partial,1,0,34,,0,A* with memory,2
+49,partial,1,0,26,,0,A* with memory,2
+50,partial,1,0,34,,0,A* with memory,2
+51,partial,1,0,24,,0,A* with memory,2
+52,partial,1,0,24,,0,A* with memory,2
+53,partial,1,0,30,,0,A* with memory,2
+54,partial,1,0,24,,0,A* with memory,2
+55,partial,1,0,32,,0,A* with memory,2
+56,partial,1,0,24,,0,A* with memory,2
+57,partial,1,0,26,,0,A* with memory,2
+58,partial,1,0,28,,0,A* with memory,2
+59,partial,1,0,22,,0,A* with memory,2
+60,partial,1,0,22,,0,A* with memory,2
+61,partial,1,0,34,,0,A* with memory,2
+62,partial,1,0,28,,0,A* with memory,2
+63,partial,1,0,28,,0,A* with memory,2
+64,partial,1,0,28,,0,A* with memory,2
+65,partial,1,0,34,,0,A* with memory,2
+66,partial,1,0,22,,0,A* with memory,2
+67,partial,1,0,22,,0,A* with memory,2
+68,partial,1,0,24,,0,A* with memory,2
+69,partial,1,0,22,,0,A* with memory,2
+70,partial,1,0,24,,0,A* with memory,2
+71,partial,1,0,26,,0,A* with memory,2
+72,partial,1,0,22,,0,A* with memory,2
+73,partial,1,0,24,,0,A* with memory,2
+74,partial,1,0,34,,0,A* with memory,2
+75,partial,1,0,24,,0,A* with memory,2
+76,partial,1,0,32,,0,A* with memory,2
+77,partial,1,0,28,,0,A* with memory,2
+78,partial,1,0,32,,0,A* with memory,2
+79,partial,1,0,26,,0,A* with memory,2
+80,partial,1,0,22,,0,A* with memory,2
+81,partial,1,0,22,,0,A* with memory,2
+82,partial,1,0,22,,0,A* with memory,2
+83,partial,1,0,24,,0,A* with memory,2
+84,partial,1,0,26,,0,A* with memory,2
+85,partial,1,0,22,,0,A* with memory,2
+86,partial,1,0,22,,0,A* with memory,2
+87,partial,1,0,26,,0,A* with memory,2
+88,partial,1,0,32,,0,A* with memory,2
+89,partial,1,0,24,,0,A* with memory,2
+90,partial,1,0,28,,0,A* with memory,2
+91,partial,1,0,32,,0,A* with memory,2
+92,partial,1,0,22,,0,A* with memory,2
+93,partial,1,0,24,,0,A* with memory,2
+94,partial,1,0,28,,0,A* with memory,2
+95,partial,1,0,26,,0,A* with memory,2
+96,partial,1,0,22,,0,A* with memory,2
+97,partial,1,0,24,,0,A* with memory,2
+98,partial,1,0,22,,0,A* with memory,2
+99,partial,1,0,22,,0,A* with memory,2
+0,partial,1,0,24,,0,A* replanning,3
+1,partial,1,0,22,,0,A* replanning,3
+2,partial,1,0,22,,0,A* replanning,3
+3,partial,1,0,22,,0,A* replanning,3
+4,partial,1,0,24,,0,A* replanning,3
+5,partial,0,0,100,,0,A* replanning,3
+6,partial,1,0,24,,0,A* replanning,3
+7,partial,1,0,22,,0,A* replanning,3
+8,partial,1,0,24,,0,A* replanning,3
+9,partial,1,0,24,,0,A* replanning,3
+10,partial,0,0,100,,0,A* replanning,3
+11,partial,0,0,100,,0,A* replanning,3
+12,partial,0,0,100,,0,A* replanning,3
+13,partial,1,0,22,,0,A* replanning,3
+14,partial,1,0,24,,0,A* replanning,3
+15,partial,1,0,22,,0,A* replanning,3
+16,partial,1,0,22,,0,A* replanning,3
+17,partial,1,0,24,,0,A* replanning,3
+18,partial,1,0,22,,0,A* replanning,3
+19,partial,1,0,22,,0,A* replanning,3
+20,partial,1,0,24,,0,A* replanning,3
+21,partial,1,0,22,,0,A* replanning,3
+22,partial,0,0,100,,0,A* replanning,3
+23,partial,1,0,24,,0,A* replanning,3
+24,partial,1,0,26,,0,A* replanning,3
+25,partial,1,0,22,,0,A* replanning,3
+26,partial,0,0,100,,0,A* replanning,3
+27,partial,1,0,24,,0,A* replanning,3
+28,partial,1,0,22,,0,A* replanning,3
+29,partial,1,0,26,,0,A* replanning,3
+30,partial,1,0,24,,0,A* replanning,3
+31,partial,1,0,22,,0,A* replanning,3
+32,partial,1,0,30,,0,A* replanning,3
+33,partial,1,0,24,,0,A* replanning,3
+34,partial,1,0,28,,0,A* replanning,3
+35,partial,1,0,22,,0,A* replanning,3
+36,partial,0,0,100,,0,A* replanning,3
+37,partial,1,0,22,,0,A* replanning,3
+38,partial,1,0,22,,0,A* replanning,3
+39,partial,1,0,22,,0,A* replanning,3
+40,partial,1,0,24,,0,A* replanning,3
+41,partial,0,0,100,,0,A* replanning,3
+42,partial,1,0,24,,0,A* replanning,3
+43,partial,1,0,22,,0,A* replanning,3
+44,partial,1,0,24,,0,A* replanning,3
+45,partial,0,0,100,,0,A* replanning,3
+46,partial,0,0,100,,0,A* replanning,3
+47,partial,0,0,100,,0,A* replanning,3
+48,partial,0,0,100,,0,A* replanning,3
+49,partial,1,0,22,,0,A* replanning,3
+50,partial,0,0,100,,0,A* replanning,3
+51,partial,1,0,22,,0,A* replanning,3
+52,partial,1,0,24,,0,A* replanning,3
+53,partial,0,0,100,,0,A* replanning,3
+54,partial,1,0,26,,0,A* replanning,3
+55,partial,0,0,100,,0,A* replanning,3
+56,partial,1,0,22,,0,A* replanning,3
+57,partial,0,0,100,,0,A* replanning,3
+58,partial,1,0,28,,0,A* replanning,3
+59,partial,1,0,22,,0,A* replanning,3
+60,partial,1,0,22,,0,A* replanning,3
+61,partial,0,0,100,,0,A* replanning,3
+62,partial,0,0,100,,0,A* replanning,3
+63,partial,0,0,100,,0,A* replanning,3
+64,partial,1,0,28,,0,A* replanning,3
+65,partial,0,0,100,,0,A* replanning,3
+66,partial,1,0,22,,0,A* replanning,3
+67,partial,1,0,22,,0,A* replanning,3
+68,partial,1,0,24,,0,A* replanning,3
+69,partial,1,0,22,,0,A* replanning,3
+70,partial,1,0,22,,0,A* replanning,3
+71,partial,1,0,24,,0,A* replanning,3
+72,partial,1,0,22,,0,A* replanning,3
+73,partial,1,0,24,,0,A* replanning,3
+74,partial,0,0,100,,0,A* replanning,3
+75,partial,1,0,24,,0,A* replanning,3
+76,partial,0,0,100,,0,A* replanning,3
+77,partial,0,0,100,,0,A* replanning,3
+78,partial,0,0,100,,0,A* replanning,3
+79,partial,1,0,22,,0,A* replanning,3
+80,partial,1,0,22,,0,A* replanning,3
+81,partial,1,0,22,,0,A* replanning,3
+82,partial,1,0,22,,0,A* replanning,3
+83,partial,1,0,22,,0,A* replanning,3
+84,partial,0,0,100,,0,A* replanning,3
+85,partial,1,0,22,,0,A* replanning,3
+86,partial,1,0,22,,0,A* replanning,3
+87,partial,0,0,100,,0,A* replanning,3
+88,partial,0,0,100,,0,A* replanning,3
+89,partial,1,0,22,,0,A* replanning,3
+90,partial,1,0,24,,0,A* replanning,3
+91,partial,0,0,100,,0,A* replanning,3
+92,partial,1,0,22,,0,A* replanning,3
+93,partial,1,0,22,,0,A* replanning,3
+94,partial,0,0,100,,0,A* replanning,3
+95,partial,1,0,26,,0,A* replanning,3
+96,partial,1,0,22,,0,A* replanning,3
+97,partial,1,0,24,,0,A* replanning,3
+98,partial,1,0,22,,0,A* replanning,3
+99,partial,1,0,22,,0,A* replanning,3
+0,partial,1,0,24,,0,A* with memory,3
+1,partial,1,0,22,,0,A* with memory,3
+2,partial,1,0,22,,0,A* with memory,3
+3,partial,1,0,22,,0,A* with memory,3
+4,partial,1,0,24,,0,A* with memory,3
+5,partial,1,0,28,,0,A* with memory,3
+6,partial,1,0,24,,0,A* with memory,3
+7,partial,1,0,22,,0,A* with memory,3
+8,partial,1,0,24,,0,A* with memory,3
+9,partial,1,0,24,,0,A* with memory,3
+10,partial,1,0,24,,0,A* with memory,3
+11,partial,1,0,26,,0,A* with memory,3
+12,partial,1,0,38,,0,A* with memory,3
+13,partial,1,0,22,,0,A* with memory,3
+14,partial,1,0,24,,0,A* with memory,3
+15,partial,1,0,22,,0,A* with memory,3
+16,partial,1,0,22,,0,A* with memory,3
+17,partial,1,0,24,,0,A* with memory,3
+18,partial,1,0,22,,0,A* with memory,3
+19,partial,1,0,22,,0,A* with memory,3
+20,partial,1,0,24,,0,A* with memory,3
+21,partial,1,0,22,,0,A* with memory,3
+22,partial,1,0,30,,0,A* with memory,3
+23,partial,1,0,24,,0,A* with memory,3
+24,partial,1,0,26,,0,A* with memory,3
+25,partial,1,0,22,,0,A* with memory,3
+26,partial,1,0,28,,0,A* with memory,3
+27,partial,1,0,24,,0,A* with memory,3
+28,partial,1,0,22,,0,A* with memory,3
+29,partial,1,0,26,,0,A* with memory,3
+30,partial,1,0,24,,0,A* with memory,3
+31,partial,1,0,22,,0,A* with memory,3
+32,partial,1,0,30,,0,A* with memory,3
+33,partial,1,0,24,,0,A* with memory,3
+34,partial,1,0,28,,0,A* with memory,3
+35,partial,1,0,22,,0,A* with memory,3
+36,partial,1,0,28,,0,A* with memory,3
+37,partial,1,0,22,,0,A* with memory,3
+38,partial,1,0,22,,0,A* with memory,3
+39,partial,1,0,22,,0,A* with memory,3
+40,partial,1,0,24,,0,A* with memory,3
+41,partial,1,0,26,,0,A* with memory,3
+42,partial,1,0,24,,0,A* with memory,3
+43,partial,1,0,22,,0,A* with memory,3
+44,partial,1,0,24,,0,A* with memory,3
+45,partial,1,0,30,,0,A* with memory,3
+46,partial,1,0,38,,0,A* with memory,3
+47,partial,1,0,34,,0,A* with memory,3
+48,partial,1,0,34,,0,A* with memory,3
+49,partial,1,0,22,,0,A* with memory,3
+50,partial,1,0,30,,0,A* with memory,3
+51,partial,1,0,22,,0,A* with memory,3
+52,partial,1,0,24,,0,A* with memory,3
+53,partial,1,0,26,,0,A* with memory,3
+54,partial,1,0,26,,0,A* with memory,3
+55,partial,1,0,28,,0,A* with memory,3
+56,partial,1,0,22,,0,A* with memory,3
+57,partial,1,0,26,,0,A* with memory,3
+58,partial,1,0,28,,0,A* with memory,3
+59,partial,1,0,22,,0,A* with memory,3
+60,partial,1,0,22,,0,A* with memory,3
+61,partial,1,0,28,,0,A* with memory,3
+62,partial,1,0,26,,0,A* with memory,3
+63,partial,1,0,26,,0,A* with memory,3
+64,partial,1,0,28,,0,A* with memory,3
+65,partial,1,0,34,,0,A* with memory,3
+66,partial,1,0,22,,0,A* with memory,3
+67,partial,1,0,22,,0,A* with memory,3
+68,partial,1,0,24,,0,A* with memory,3
+69,partial,1,0,22,,0,A* with memory,3
+70,partial,1,0,22,,0,A* with memory,3
+71,partial,1,0,24,,0,A* with memory,3
+72,partial,1,0,22,,0,A* with memory,3
+73,partial,1,0,24,,0,A* with memory,3
+74,partial,1,0,32,,0,A* with memory,3
+75,partial,1,0,24,,0,A* with memory,3
+76,partial,1,0,30,,0,A* with memory,3
+77,partial,1,0,26,,0,A* with memory,3
+78,partial,1,0,30,,0,A* with memory,3
+79,partial,1,0,22,,0,A* with memory,3
+80,partial,1,0,22,,0,A* with memory,3
+81,partial,1,0,22,,0,A* with memory,3
+82,partial,1,0,22,,0,A* with memory,3
+83,partial,1,0,22,,0,A* with memory,3
+84,partial,1,0,26,,0,A* with memory,3
+85,partial,1,0,22,,0,A* with memory,3
+86,partial,1,0,22,,0,A* with memory,3
+87,partial,1,0,26,,0,A* with memory,3
+88,partial,1,0,32,,0,A* with memory,3
+89,partial,1,0,22,,0,A* with memory,3
+90,partial,1,0,24,,0,A* with memory,3
+91,partial,1,0,32,,0,A* with memory,3
+92,partial,1,0,22,,0,A* with memory,3
+93,partial,1,0,22,,0,A* with memory,3
+94,partial,1,0,30,,0,A* with memory,3
+95,partial,1,0,26,,0,A* with memory,3
+96,partial,1,0,22,,0,A* with memory,3
+97,partial,1,0,24,,0,A* with memory,3
+98,partial,1,0,22,,0,A* with memory,3
+99,partial,1,0,22,,0,A* with memory,3
+0,partial,1,0,24,,0,A* replanning,4
+1,partial,1,0,22,,0,A* replanning,4
+2,partial,1,0,22,,0,A* replanning,4
+3,partial,1,0,22,,0,A* replanning,4
+4,partial,1,0,22,,0,A* replanning,4
+5,partial,1,0,28,,0,A* replanning,4
+6,partial,1,0,24,,0,A* replanning,4
+7,partial,1,0,22,,0,A* replanning,4
+8,partial,1,0,22,,0,A* replanning,4
+9,partial,1,0,24,,0,A* replanning,4
+10,partial,1,0,22,,0,A* replanning,4
+11,partial,0,0,100,,0,A* replanning,4
+12,partial,0,0,100,,0,A* replanning,4
+13,partial,1,0,22,,0,A* replanning,4
+14,partial,1,0,24,,0,A* replanning,4
+15,partial,1,0,22,,0,A* replanning,4
+16,partial,1,0,22,,0,A* replanning,4
+17,partial,1,0,22,,0,A* replanning,4
+18,partial,1,0,22,,0,A* replanning,4
+19,partial,1,0,22,,0,A* replanning,4
+20,partial,1,0,24,,0,A* replanning,4
+21,partial,1,0,22,,0,A* replanning,4
+22,partial,0,0,100,,0,A* replanning,4
+23,partial,1,0,24,,0,A* replanning,4
+24,partial,1,0,24,,0,A* replanning,4
+25,partial,1,0,22,,0,A* replanning,4
+26,partial,0,0,100,,0,A* replanning,4
+27,partial,1,0,24,,0,A* replanning,4
+28,partial,1,0,22,,0,A* replanning,4
+29,partial,1,0,24,,0,A* replanning,4
+30,partial,1,0,24,,0,A* replanning,4
+31,partial,1,0,22,,0,A* replanning,4
+32,partial,1,0,30,,0,A* replanning,4
+33,partial,1,0,24,,0,A* replanning,4
+34,partial,1,0,26,,0,A* replanning,4
+35,partial,1,0,22,,0,A* replanning,4
+36,partial,1,0,26,,0,A* replanning,4
+37,partial,1,0,22,,0,A* replanning,4
+38,partial,1,0,22,,0,A* replanning,4
+39,partial,1,0,22,,0,A* replanning,4
+40,partial,1,0,24,,0,A* replanning,4
+41,partial,1,0,26,,0,A* replanning,4
+42,partial,1,0,22,,0,A* replanning,4
+43,partial,1,0,22,,0,A* replanning,4
+44,partial,1,0,24,,0,A* replanning,4
+45,partial,0,0,100,,0,A* replanning,4
+46,partial,0,0,100,,0,A* replanning,4
+47,partial,0,0,100,,0,A* replanning,4
+48,partial,0,0,100,,0,A* replanning,4
+49,partial,1,0,22,,0,A* replanning,4
+50,partial,0,0,100,,0,A* replanning,4
+51,partial,1,0,22,,0,A* replanning,4
+52,partial,1,0,24,,0,A* replanning,4
+53,partial,0,0,100,,0,A* replanning,4
+54,partial,1,0,22,,0,A* replanning,4
+55,partial,0,0,100,,0,A* replanning,4
+56,partial,1,0,22,,0,A* replanning,4
+57,partial,1,0,24,,0,A* replanning,4
+58,partial,1,0,28,,0,A* replanning,4
+59,partial,1,0,22,,0,A* replanning,4
+60,partial,1,0,22,,0,A* replanning,4
+61,partial,0,0,100,,0,A* replanning,4
+62,partial,1,0,24,,0,A* replanning,4
+63,partial,0,0,100,,0,A* replanning,4
+64,partial,1,0,28,,0,A* replanning,4
+65,partial,0,0,100,,0,A* replanning,4
+66,partial,1,0,22,,0,A* replanning,4
+67,partial,1,0,22,,0,A* replanning,4
+68,partial,1,0,24,,0,A* replanning,4
+69,partial,1,0,22,,0,A* replanning,4
+70,partial,1,0,22,,0,A* replanning,4
+71,partial,1,0,24,,0,A* replanning,4
+72,partial,1,0,22,,0,A* replanning,4
+73,partial,1,0,24,,0,A* replanning,4
+74,partial,0,0,100,,0,A* replanning,4
+75,partial,1,0,22,,0,A* replanning,4
+76,partial,0,0,100,,0,A* replanning,4
+77,partial,1,0,24,,0,A* replanning,4
+78,partial,0,0,100,,0,A* replanning,4
+79,partial,1,0,22,,0,A* replanning,4
+80,partial,1,0,22,,0,A* replanning,4
+81,partial,1,0,22,,0,A* replanning,4
+82,partial,1,0,22,,0,A* replanning,4
+83,partial,1,0,22,,0,A* replanning,4
+84,partial,1,0,26,,0,A* replanning,4
+85,partial,1,0,22,,0,A* replanning,4
+86,partial,1,0,22,,0,A* replanning,4
+87,partial,1,0,26,,0,A* replanning,4
+88,partial,1,0,28,,0,A* replanning,4
+89,partial,1,0,22,,0,A* replanning,4
+90,partial,1,0,24,,0,A* replanning,4
+91,partial,1,0,30,,0,A* replanning,4
+92,partial,1,0,22,,0,A* replanning,4
+93,partial,1,0,22,,0,A* replanning,4
+94,partial,0,0,100,,0,A* replanning,4
+95,partial,1,0,26,,0,A* replanning,4
+96,partial,1,0,22,,0,A* replanning,4
+97,partial,1,0,24,,0,A* replanning,4
+98,partial,1,0,22,,0,A* replanning,4
+99,partial,1,0,22,,0,A* replanning,4
+0,partial,1,0,24,,0,A* with memory,4
+1,partial,1,0,22,,0,A* with memory,4
+2,partial,1,0,22,,0,A* with memory,4
+3,partial,1,0,22,,0,A* with memory,4
+4,partial,1,0,22,,0,A* with memory,4
+5,partial,1,0,28,,0,A* with memory,4
+6,partial,1,0,24,,0,A* with memory,4
+7,partial,1,0,22,,0,A* with memory,4
+8,partial,1,0,22,,0,A* with memory,4
+9,partial,1,0,24,,0,A* with memory,4
+10,partial,1,0,22,,0,A* with memory,4
+11,partial,1,0,26,,0,A* with memory,4
+12,partial,1,0,36,,0,A* with memory,4
+13,partial,1,0,22,,0,A* with memory,4
+14,partial,1,0,24,,0,A* with memory,4
+15,partial,1,0,22,,0,A* with memory,4
+16,partial,1,0,22,,0,A* with memory,4
+17,partial,1,0,22,,0,A* with memory,4
+18,partial,1,0,22,,0,A* with memory,4
+19,partial,1,0,22,,0,A* with memory,4
+20,partial,1,0,24,,0,A* with memory,4
+21,partial,1,0,22,,0,A* with memory,4
+22,partial,1,0,28,,0,A* with memory,4
+23,partial,1,0,24,,0,A* with memory,4
+24,partial,1,0,24,,0,A* with memory,4
+25,partial,1,0,22,,0,A* with memory,4
+26,partial,1,0,28,,0,A* with memory,4
+27,partial,1,0,24,,0,A* with memory,4
+28,partial,1,0,22,,0,A* with memory,4
+29,partial,1,0,24,,0,A* with memory,4
+30,partial,1,0,24,,0,A* with memory,4
+31,partial,1,0,22,,0,A* with memory,4
+32,partial,1,0,30,,0,A* with memory,4
+33,partial,1,0,24,,0,A* with memory,4
+34,partial,1,0,26,,0,A* with memory,4
+35,partial,1,0,22,,0,A* with memory,4
+36,partial,1,0,26,,0,A* with memory,4
+37,partial,1,0,22,,0,A* with memory,4
+38,partial,1,0,22,,0,A* with memory,4
+39,partial,1,0,22,,0,A* with memory,4
+40,partial,1,0,24,,0,A* with memory,4
+41,partial,1,0,26,,0,A* with memory,4
+42,partial,1,0,22,,0,A* with memory,4
+43,partial,1,0,22,,0,A* with memory,4
+44,partial,1,0,24,,0,A* with memory,4
+45,partial,1,0,30,,0,A* with memory,4
+46,partial,1,0,30,,0,A* with memory,4
+47,partial,1,0,30,,0,A* with memory,4
+48,partial,1,0,32,,0,A* with memory,4
+49,partial,1,0,22,,0,A* with memory,4
+50,partial,1,0,30,,0,A* with memory,4
+51,partial,1,0,22,,0,A* with memory,4
+52,partial,1,0,24,,0,A* with memory,4
+53,partial,1,0,26,,0,A* with memory,4
+54,partial,1,0,22,,0,A* with memory,4
+55,partial,1,0,28,,0,A* with memory,4
+56,partial,1,0,22,,0,A* with memory,4
+57,partial,1,0,24,,0,A* with memory,4
+58,partial,1,0,28,,0,A* with memory,4
+59,partial,1,0,22,,0,A* with memory,4
+60,partial,1,0,22,,0,A* with memory,4
+61,partial,1,0,24,,0,A* with memory,4
+62,partial,1,0,24,,0,A* with memory,4
+63,partial,1,0,24,,0,A* with memory,4
+64,partial,1,0,28,,0,A* with memory,4
+65,partial,1,0,32,,0,A* with memory,4
+66,partial,1,0,22,,0,A* with memory,4
+67,partial,1,0,22,,0,A* with memory,4
+68,partial,1,0,24,,0,A* with memory,4
+69,partial,1,0,22,,0,A* with memory,4
+70,partial,1,0,22,,0,A* with memory,4
+71,partial,1,0,24,,0,A* with memory,4
+72,partial,1,0,22,,0,A* with memory,4
+73,partial,1,0,24,,0,A* with memory,4
+74,partial,1,0,30,,0,A* with memory,4
+75,partial,1,0,22,,0,A* with memory,4
+76,partial,1,0,28,,0,A* with memory,4
+77,partial,1,0,24,,0,A* with memory,4
+78,partial,1,0,28,,0,A* with memory,4
+79,partial,1,0,22,,0,A* with memory,4
+80,partial,1,0,22,,0,A* with memory,4
+81,partial,1,0,22,,0,A* with memory,4
+82,partial,1,0,22,,0,A* with memory,4
+83,partial,1,0,22,,0,A* with memory,4
+84,partial,1,0,26,,0,A* with memory,4
+85,partial,1,0,22,,0,A* with memory,4
+86,partial,1,0,22,,0,A* with memory,4
+87,partial,1,0,26,,0,A* with memory,4
+88,partial,1,0,28,,0,A* with memory,4
+89,partial,1,0,22,,0,A* with memory,4
+90,partial,1,0,24,,0,A* with memory,4
+91,partial,1,0,30,,0,A* with memory,4
+92,partial,1,0,22,,0,A* with memory,4
+93,partial,1,0,22,,0,A* with memory,4
+94,partial,1,0,30,,0,A* with memory,4
+95,partial,1,0,26,,0,A* with memory,4
+96,partial,1,0,22,,0,A* with memory,4
+97,partial,1,0,24,,0,A* with memory,4
+98,partial,1,0,22,,0,A* with memory,4
+99,partial,1,0,22,,0,A* with memory,4

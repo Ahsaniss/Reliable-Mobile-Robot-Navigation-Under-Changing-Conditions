@@ -1,0 +1,41 @@
+scenario,severity,agent,episodes,success_rate,mean_collisions
+dropout,0.0,Q-learning seed 0,50,0.92,5.26
+dropout,0.0,Q-learning seed 1,50,0.4,40.96
+dropout,0.0,Q-learning seed 2,50,0.7,15.42
+dropout,0.0,Reactive,50,0.14,85.2
+dropout,0.0,Vector field,50,0.98,2.02
+dropout,0.1,Q-learning seed 0,50,1.0,1.68
+dropout,0.1,Q-learning seed 1,50,0.2,48.08
+dropout,0.1,Q-learning seed 2,50,0.82,5.2
+dropout,0.1,Reactive,50,0.14,85.24
+dropout,0.1,Vector field,50,0.98,2.28
+dropout,0.25,Q-learning seed 0,50,0.98,4.1
+dropout,0.25,Q-learning seed 1,50,0.08,59.72
+dropout,0.25,Q-learning seed 2,50,0.82,4.44
+dropout,0.25,Reactive,50,0.14,85.3
+dropout,0.25,Vector field,50,0.98,2.48
+dropout,0.4,Q-learning seed 0,50,0.98,3.34
+dropout,0.4,Q-learning seed 1,50,0.02,65.72
+dropout,0.4,Q-learning seed 2,50,0.86,4.82
+dropout,0.4,Reactive,50,0.14,85.32
+dropout,0.4,Vector field,50,0.98,3.48
+noise,0.0,Q-learning seed 0,50,0.92,5.26
+noise,0.0,Q-learning seed 1,50,0.4,40.96
+noise,0.0,Q-learning seed 2,50,0.7,15.42
+noise,0.0,Reactive,50,0.14,85.2
+noise,0.0,Vector field,50,0.98,2.02
+noise,0.08,Q-learning seed 0,50,0.94,6.36
+noise,0.08,Q-learning seed 1,50,0.12,63.62
+noise,0.08,Q-learning seed 2,50,0.7,12.24
+noise,0.08,Reactive,50,0.14,85.22
+noise,0.08,Vector field,50,0.98,2.56
+noise,0.16,Q-learning seed 0,50,0.96,3.92
+noise,0.16,Q-learning seed 1,50,0.06,62.14
+noise,0.16,Q-learning seed 2,50,0.74,8.8
+noise,0.16,Reactive,50,0.14,85.24
+noise,0.16,Vector field,50,0.98,2.68
+noise,0.32,Q-learning seed 0,50,1.0,1.22
+noise,0.32,Q-learning seed 1,50,0.2,51.06
+noise,0.32,Q-learning seed 2,50,0.86,4.52
+noise,0.32,Reactive,50,0.14,85.22
+noise,0.32,Vector field,50,1.0,1.24
